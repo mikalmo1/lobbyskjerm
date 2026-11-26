@@ -496,7 +496,11 @@ var GITHUB_USER = "";                 // auto på *.github.io — overstyr ved b
 var GITHUB_REPO = "";
 var PLAKAT_MAPPE = "plakater";
 var RELEASE_TAG = "infoskjerm";
-var KULTURSAL_API = "https://www.taletkultursal.no/wp-json/tribe/events/v1/events?per_page=12";
+/* per_page 30: kinoforestillingene står nå også i kalenderen (publisert av Knuten,
+   slug «bygdekino-…») og filtreres bort under, så de ikke skal fortrenge Tælet-
+   arrangementene. Kinoen har egne plakater på skjermen. */
+var KULTURSAL_API = "https://www.taletkultursal.no/wp-json/tribe/events/v1/events?per_page=30";
+var KNUTEN_KINO_SLUG = "bygdekino-";
 var VAER_LAT = 63.2175, VAER_LON = 11.0333;   // Mebonden/Selbu
 var VAER_IKON = "https://raw.githubusercontent.com/metno/weathericons/main/weather/svg/";
 var SEKUNDER_PER_SLIDE = 12;
@@ -571,7 +575,9 @@ function hentKultursal(){
     .then(function(r){ return r.json(); })
     .then(function(j){
       var idag = startenAvIdag();
-      return (j.events || []).map(function(ev){
+      return (j.events || []).filter(function(ev){
+        return String(ev.slug || "").indexOf(KNUTEN_KINO_SLUG) !== 0;
+      }).map(function(ev){
         return {
           media: "bilde",
           kategori: "kultursal",
@@ -582,7 +588,8 @@ function hentKultursal(){
           url: pickImage(ev.image)
         };
       }).filter(function(e){ return e.url && e.dato && e.dato >= idag; })
-        .sort(function(a,b){ return a.dato - b.dato; });
+        .sort(function(a,b){ return a.dato - b.dato; })
+        .slice(0, 12);   // samme tak som før: høyst tolv Tælet-arrangementer i runden
     })
     .catch(function(){ return []; });
 }
