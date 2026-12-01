@@ -145,8 +145,8 @@
   },
   {
    "dato": "2027-03-10",
-   "avlyst": false,
-   "avlyst_grunn": null,
+   "avlyst": true,
+   "avlyst_grunn": "Tælet er opptatt",
    "lukket": false,
    "lukket_notat": null,
    "forestillinger": []
