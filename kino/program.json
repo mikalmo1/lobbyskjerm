@@ -153,8 +153,8 @@
   },
   {
    "dato": "2027-03-24",
-   "avlyst": false,
-   "avlyst_grunn": null,
+   "avlyst": true,
+   "avlyst_grunn": "Påskeferie",
    "lukket": false,
    "lukket_notat": null,
    "forestillinger": []
@@ -191,5 +191,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-01T09:30"
+ "oppdatert": "2026-12-01T09:31"
 }
