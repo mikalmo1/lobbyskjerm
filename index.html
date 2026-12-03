@@ -552,7 +552,7 @@ function p2(n){ return (n < 10 ? "0" : "") + n; }
 function fmtDato(d, medTid){
   var t = DAGER[d.getDay()] + " " + d.getDate() + ". " + MND[d.getMonth()];
   if (d.getFullYear() !== new Date().getFullYear()) t += " " + d.getFullYear();
-  if (medTid) t += " <b>kl. " + d.getHours() + ":" + p2(d.getMinutes()) + "</b>";
+  if (medTid) t += " <b>kl. " + d.getHours() + "." + p2(d.getMinutes()) + "</b>";
   return t;
 }
 function decodeEntities(s){
@@ -803,7 +803,7 @@ function fmtBussTid(d){
   var diffMin = Math.round((d - Date.now()) / 60000);
   if (diffMin <= 0) return "nå";
   if (diffMin < 60) return "om " + diffMin + " min";
-  var t = "kl. " + d.getHours() + ":" + p2(d.getMinutes());
+  var t = "kl. " + d.getHours() + "." + p2(d.getMinutes());
   if (d.getDate() !== new Date().getDate()) t = "i morgen " + t;
   return t;
 }
