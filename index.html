@@ -831,7 +831,9 @@ function tegnKinodag(s){
   var h = "";
   for (var i = 0; i < s.filmer.length; i++){
     var f = s.filmer[i];
-    var plakat = String(f.plakat || "").replace(/([?&])w=\d+/, "$1w=600");
+    // Eget stående bilde fra Knuten (kino/plakat/) foran Bygdekinoens plakat.
+    var plakat = f.plakat_fil ? "kino/plakat/" + f.plakat_fil
+               : String(f.plakat || "").replace(/([?&])w=\d+/, "$1w=600");
     var meta = [];
     if (f.aldersgrense) meta.push(/^\d+$/.test(f.aldersgrense) ? "Aldersgrense " + f.aldersgrense : f.aldersgrense);
     if (f.spilletid) meta.push(Math.floor(f.spilletid / 60) + " t " + (f.spilletid % 60) + " min");
