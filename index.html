@@ -122,6 +122,16 @@
     background:var(--gold);
     -webkit-transform:rotate(45deg); transform:rotate(45deg);
   }
+  /* Kategorilappen for Tælet-arrangementer: samme farger som på taletkultursal.no
+     og i Knuten (Mikal 04.12.2026). Fargene kommer fra Knuten, se hentKategorifarger(). */
+  .kat{
+    display:inline-block; margin-left:1.2vw;
+    padding:.35vh .7vw .25vh; border-radius:.25vw;
+    font-family:'Oswald', sans-serif; font-weight:600;
+    font-size:1.15vw; letter-spacing:.18vw; line-height:1.2;
+  }
+  .kat[hidden]{ display:none; }
+  #kat-fam{ margin-left:.5vw; }
   .title{
     font-family:'Oswald', sans-serif;
     font-weight:600;
@@ -431,7 +441,7 @@
   <video id="video" muted playsinline preload="auto" style="display:none"></video>
   <div class="cine__scrim"></div>
   <div class="cine__text" id="tekst">
-    <div class="kicker"><span class="kicker__dot"></span><span id="kicker"></span></div>
+    <div class="kicker"><span class="kicker__dot"></span><span id="kicker"></span><span class="kat" id="kat" hidden></span><span class="kat" id="kat-fam" hidden>Familie</span></div>
     <h1 class="title" id="tittel"></h1>
     <div class="rule" id="rule"></div>
     <div class="when" id="dato"></div>
@@ -569,6 +579,55 @@ function pickImage(img){
   return img.url || null;
 }
 
+/* --- Kategorifargene: én liste i Knuten ---
+   Knuten skriver fargene inn i oppsettet for forsiden (siden «knuten-oppsett» på
+   taletkultursal.no). Skjermen leser dem derfra, og bruker listen under hvis
+   siden ikke svarer. Listen under er bare reserve og trenger ikke holdes lik. */
+var KNUTEN_OPPSETT_API = "https://www.taletkultursal.no/wp-json/wp/v2/pages?slug=knuten-oppsett&_fields=content";
+var KATEGORIFARGER = {
+  teater:   {navn:"Teater", bunn:"#51276D", tekst:"#FFFFFF", strek:"#51276D"},
+  konsert:  {navn:"Konsert", bunn:"#0E5C58", tekst:"#FFFFFF", strek:"#0E5C58"},
+  humor:    {navn:"Humor", bunn:"#A8381A", tekst:"#FFFFFF", strek:"#A8381A"},
+  foredrag: {navn:"Foredrag og debatt", bunn:"#34507E", tekst:"#FFFFFF", strek:"#34507E"},
+  kunst:    {navn:"Kunst og utstilling", bunn:"#8E1F55", tekst:"#FFFFFF", strek:"#8E1F55"},
+  treff:    {navn:"Treff", bunn:"#4A6A23", tekst:"#FFFFFF", strek:"#4A6A23"},
+  film:     {navn:"Film", bunn:"#E8D44D", tekst:"#1F3A1F", strek:"#1F3A1F"}
+};
+function hentKategorifarger(){
+  return fetch(KNUTEN_OPPSETT_API, {cache:"no-store"})
+    .then(function(r){ return r.json(); })
+    .then(function(sider){
+      var html = sider && sider[0] && sider[0].content && sider[0].content.rendered;
+      if (!html) return;
+      var pre = new DOMParser().parseFromString(html, "text/html").getElementById("tk-oppsett");
+      var d = pre ? JSON.parse(pre.textContent) : null;
+      if (d && d.kategorifarger && d.kategorifarger.teater) KATEGORIFARGER = d.kategorifarger;
+    })
+    .catch(function(){ /* behold reservelisten */ });
+}
+function kategoriAv(ev){
+  var slugs = (ev.categories || []).map(function(c){ return c.slug; });
+  var kat = null;
+  for (var i = 0; i < slugs.length; i++){
+    if (slugs[i] !== "familie" && KATEGORIFARGER[slugs[i]]){ kat = slugs[i]; break; }
+  }
+  return {kat: kat, familie: slugs.indexOf("familie") > -1};
+}
+
+function visKategori(s){
+  var el = document.getElementById("kat"), fam = document.getElementById("kat-fam");
+  var k = s.sjanger && KATEGORIFARGER[s.sjanger];
+  if (k){
+    el.textContent = k.navn;
+    el.style.background = k.bunn; el.style.color = k.tekst;
+    el.hidden = false;
+  } else {
+    el.hidden = true;
+  }
+  fam.hidden = !(k && s.familie);
+  if (k){ fam.style.background = "#FFFFFF"; fam.style.color = k.strek; }
+}
+
 /* --- Tælet Kultursal: åpent The Events Calendar-API --- */
 function hentKultursal(){
   return fetch(KULTURSAL_API, {cache:"no-store"})
@@ -578,10 +637,13 @@ function hentKultursal(){
       return (j.events || []).filter(function(ev){
         return String(ev.slug || "").indexOf(KNUTEN_KINO_SLUG) !== 0;
       }).map(function(ev){
+        var k = kategoriAv(ev);
         return {
           media: "bilde",
           kategori: "kultursal",
           kicker: "Tælet Kultursal",
+          sjanger: k.kat,
+          familie: k.familie,
           tittel: decodeEntities(ev.title),
           dato: parseWpDato(ev.start_date),
           medTid: true,
@@ -1126,6 +1188,7 @@ function visSlide(n){
           bg.src = s.url;
           bg.style.display = "block";
           document.getElementById("kicker").textContent = s.kicker;
+          visKategori(s);
           document.getElementById("tittel").textContent = s.tittel;
           document.getElementById("dato").innerHTML = s.dato ? fmtDato(s.dato, s.medTid) : "";
           _vis(document.getElementById("rule"), true);
@@ -1227,7 +1290,7 @@ function nesteSlide(){
 }
 
 function lastData(){
-  Promise.all([hentKultursal(), hentPlakater(), hentVaer()]).then(function(res){
+  Promise.all([hentKategorifarger().then(hentKultursal), hentPlakater(), hentVaer()]).then(function(res){
     var ny = res[0].concat(res[1]);
     if (res[2]) ny.push(res[2]);   // «Selbu i dag» sist i runden
     alleSlides = ny;
