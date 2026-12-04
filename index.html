@@ -7,8 +7,8 @@
 
 <!--
   Infoskjerm for lobbyskjermen (Samsung S6/MagicInfo, 1920×1080).
-  Design: «kinematisk» retning fra Claude Design-leveransen (kongelilla fra
-  taletkultursal.no + gull-aksent, Oswald/Barlow). Skrevet for GAMMEL nettleser
+  Design: Tælet-drakten fra taletkultursal.no (Mikal 04.12.2026): signaturlilla,
+  lys lilla, Roboto Condensed/Roboto og lilla bunnlinje. Skrevet for GAMMEL nettleser
   (~Chromium 56): ingen grid, flex-gap, inset, aspect-ratio, clamp().
 
   Innhold (hentes dynamisk):
@@ -46,354 +46,319 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 
 <style>
+  /* Tælet-drakten (Mikal 04.12.2026): samme farger og skrift som taletkultursal.no.
+     Signaturlilla #51276D, lys lilla #E6DBEF, Roboto Condensed 800 med store
+     bokstaver i overskrifter og Roboto i brødtekst. Bunnlinja er lilla som
+     toppen av nettsiden. Gammel nettleser: ingen grid, flex-gap, inset,
+     aspect-ratio eller clamp(). */
   :root{
-    --purple:      #4a2570;
-    --purple-lite: #6a3f9b;
-    --purple-deep: #2a1642;
-    --ink:         #180e28;
-    --gold:        #d8b25f;
+    --lilla:       #51276D;
+    --lilla-mork:  #1d0f26;
+    --lys:         #E6DBEF;
+    --aksent:      #D2BCE6;   /* lys lilla på mørk bunn: etiketter, prikker */
+    --blekk:       #140a1a;
+    --graa:        #5b4d66;
   }
   *{ box-sizing:border-box; margin:0; padding:0; }
-  html,body{ width:100%; height:100%; overflow:hidden; background:var(--ink); }
-  body{ font-family:'Barlow', Arial, sans-serif; -webkit-font-smoothing:antialiased; }
+  html,body{ width:100%; height:100%; overflow:hidden; background:var(--lilla-mork); }
+  body{ font-family:'Roboto', Arial, sans-serif; font-weight:300; letter-spacing:.03vw; -webkit-font-smoothing:antialiased; }
 
-  .lag{ position:absolute; top:0; left:0; right:0; bottom:0; }
+  .lag{ position:absolute; top:0; left:0; right:0; bottom:0; opacity:1; transition:opacity .7s ease; }
+  .lag.skjul{ opacity:0; }
+  .overskrift{ font-family:'Roboto Condensed', 'Roboto', sans-serif; font-weight:800; text-transform:uppercase; letter-spacing:0; }
 
-  /* ===== Kinematisk arrangement-slide ===== */
-  #slide{ background:var(--ink); opacity:1; transition:opacity .7s ease; }
-  #slide.skjul{ opacity:0; }
-
+  /* ===== Ett arrangement: som toppen av forsiden ===== */
+  #slide{ background:var(--lilla-mork); }
   .cine__bg{
     position:absolute; top:-6vh; left:-6vw; right:-6vw; bottom:-6vh;
     width:112vw; height:112vh;
     object-fit:cover;
-    -webkit-filter:blur(3.2vh) brightness(.5) saturate(1.05);
-            filter:blur(3.2vh) brightness(.5) saturate(1.05);
-    opacity:.9;
+    -webkit-filter:blur(4vh) saturate(1.15);
+            filter:blur(4vh) saturate(1.15);
+    opacity:.5;
+  }
+  .cine__scrim{
+    position:absolute; top:0; left:0; right:0; bottom:0;
+    background:linear-gradient(to right, rgba(29,15,38,.97) 0%, rgba(29,15,38,.86) 40%, rgba(29,15,38,.4) 100%);
   }
   .cine__poster{
     position:absolute;
-    top:5vh; left:6vw; right:6vw;
-    width:88vw; height:55vh;   /* stopper før tekstsonen — brede bannere krasjet med tittelen */
+    top:7vh; bottom:17.2vh; left:50vw; right:5.5vw;
+    width:44.5vw; height:75.8vh;
     object-fit:contain;
-    object-position:50% 0;     /* anker mot toppen, ikke sentrert nedover */
-    filter:drop-shadow(0 2vh 5vh rgba(0,0,0,.6));
+    object-position:50% 50%;
+    -webkit-filter:drop-shadow(0 3vh 5vh rgba(0,0,0,.55));
+            filter:drop-shadow(0 3vh 5vh rgba(0,0,0,.55));
   }
-  .cine__scrim{
-    position:absolute; left:0; right:0; bottom:0;
-    height:52vh;
-    background:linear-gradient(to top, rgba(15,8,25,.96) 0%, rgba(15,8,25,.86) 26%, rgba(15,8,25,0) 100%);
+  .cine__text{
+    position:absolute; top:0; bottom:10.2vh; left:6.25vw; width:40vw;
+    display:flex; flex-direction:column; justify-content:center;
+    color:#fff;
   }
-  .cine__text{ position:absolute; left:6vw; right:6vw; bottom:12vh; }
 
-  /* video + [skjerm]-bilder: full-bleed uten tekst */
+  /* video + [skjerm]-bilder: hele flaten over bunnlinja, uten tekst */
   #slide.fullmedia .cine__bg, #slide.fullmedia .cine__scrim, #slide.fullmedia .cine__text{ display:none; }
   #slide.fullmedia .cine__poster{
-    top:0; left:0; right:0; bottom:0;
-    width:100vw; height:100vh;
-    object-position:50% 50%;
-    filter:none;
+    top:0; left:0; right:0; bottom:10.2vh;
+    width:100vw; height:89.8vh;
+    -webkit-filter:none; filter:none;
   }
   #video{
-    position:absolute; top:0; left:0; right:0; bottom:0;
-    width:100vw; height:100vh;
+    position:absolute; top:0; left:0; right:0; bottom:10.2vh;
+    width:100vw; height:89.8vh;
     object-fit:contain;
-    background:#000;
+    background:var(--lilla-mork);
   }
 
-  /* ===== Tekstblokker ===== */
+  /* ===== Tekst på arrangementet ===== */
   .kicker{
-    font-family:'Oswald', sans-serif;
-    font-weight:600;
-    text-transform:uppercase;
-    letter-spacing:.28vw;
-    font-size:1.5vw;
-    color:var(--gold);
     display:flex; align-items:center;
-    margin-bottom:2.4vh;
+    margin-bottom:3.4vh;
+    font-family:'Roboto', sans-serif; font-weight:700;
+    text-transform:uppercase; letter-spacing:.22vw;
+    font-size:1.25vw; color:var(--aksent);
   }
-  .kicker__dot{
-    display:inline-block;
-    width:1.15vw; height:1.15vw;
-    margin-right:1vw;
-    background:var(--gold);
-    -webkit-transform:rotate(45deg); transform:rotate(45deg);
-  }
-  /* Kategorilappen for Tælet-arrangementer: samme farger som på taletkultursal.no
-     og i Knuten (Mikal 04.12.2026). Fargene kommer fra Knuten, se hentKategorifarger(). */
+  /* Kategorilappen: samme farger som på taletkultursal.no og i Knuten
+     (Mikal 04.12.2026). Fargene kommer fra Knuten, se hentKategorifarger(). */
   .kat{
-    display:inline-block; margin-left:1.2vw;
-    padding:.35vh .7vw .25vh; border-radius:.25vw;
-    font-family:'Oswald', sans-serif; font-weight:600;
-    font-size:1.15vw; letter-spacing:.18vw; line-height:1.2;
+    display:inline-block; margin-right:.9vw;
+    padding:.75vh .85vw .65vh; border-radius:.2vw;
+    font-family:'Roboto', sans-serif; font-weight:700;
+    font-size:1.2vw; letter-spacing:.12vw; line-height:1.15;
+    text-transform:uppercase;
+    box-shadow:0 0 0 .1vw rgba(230,219,239,.55);
   }
   .kat[hidden]{ display:none; }
-  #kat-fam{ margin-left:.5vw; }
-  .title{
-    font-family:'Oswald', sans-serif;
-    font-weight:600;
-    line-height:1.02;
-    letter-spacing:.005em;
-    color:#fff;
-    font-size:4.4vw;
-    text-shadow:0 .4vh 3vh rgba(0,0,0,.55);
-  }
-  .rule{ width:9vw; height:.35vh; margin:3.2vh 0; border-radius:1vh; background:var(--gold); }
+  #kat-fam{ margin-left:-.5vw; }
+  .title{ color:#fff; line-height:.98; margin-bottom:2.6vh; font-size:5vw; }
+  .title.t-xl{ font-size:6.2vw; }
+  .title.t-m{  font-size:4vw; }
+  .title.t-s{  font-size:3.3vw; }
+  .arr{ font-family:'Roboto', sans-serif; font-weight:300; font-size:1.9vw; color:var(--lys); margin-bottom:4vh; }
+  .arr:empty{ display:none; }
   .when{
-    font-family:'Barlow', sans-serif;
-    font-weight:500;
-    font-size:2.05vw;
-    line-height:1.15;
-    color:#e9e2f2;
+    font-family:'Roboto Condensed', sans-serif; font-weight:700;
+    font-size:2.5vw; line-height:1.15; color:#fff;
   }
   .when b{ font-weight:700; }
+  .merker{ margin-top:3.6vh; }
+  .merker:empty{ display:none; }
+
+  /* Billettstatus og «gratis» som lapper, slik som på kortene på nettsiden */
+  .status{
+    display:inline-flex; align-items:center;
+    font-family:'Roboto', sans-serif; font-weight:700;
+    font-size:1.45vw; padding:.9vh 1.15vw; border-radius:.3vw;
+    line-height:1.2;
+  }
+  .status--ute{ background:#0d070f; color:#fff; box-shadow:0 0 0 .1vw rgba(255,255,255,.4); }
+  .status--faa{ background:#FFF1D6; color:#7A4A00; }
+  .status--faa:before{ content:""; width:.62vw; height:.62vw; border-radius:50%; background:#C77700; margin-right:.6vw; }
+  .status--gratis{ background:var(--lys); color:var(--lilla); }
 
   /* inn-animasjon på tekst når slide byttes */
   @keyframes fadeUp{ from{ opacity:0; -webkit-transform:translateY(2vh); transform:translateY(2vh);} to{ opacity:1; -webkit-transform:none; transform:none;} }
-  .anim .kicker, .anim .title, .anim .rule, .anim .when{
+  .anim .kicker, .anim .title, .anim .arr, .anim .when, .anim .merker{
     -webkit-animation:fadeUp .7s ease both; animation:fadeUp .7s ease both;
   }
-  .anim .title{ -webkit-animation-delay:.08s; animation-delay:.08s; }
-  .anim .rule{  -webkit-animation-delay:.14s; animation-delay:.14s; }
-  .anim .when{  -webkit-animation-delay:.20s; animation-delay:.20s; }
+  .anim .title{  -webkit-animation-delay:.08s; animation-delay:.08s; }
+  .anim .arr{    -webkit-animation-delay:.14s; animation-delay:.14s; }
+  .anim .when{   -webkit-animation-delay:.20s; animation-delay:.20s; }
+  .anim .merker{ -webkit-animation-delay:.26s; animation-delay:.26s; }
 
-  /* ===== Rolige flater: fallback + vær ===== */
-  .calm{ background:linear-gradient(155deg, #56308a 0%, var(--purple) 42%, var(--purple-deep) 100%); }
-  .calm:after{
-    content:"";
-    position:absolute; top:0; left:0; right:0; bottom:0;
-    box-shadow:inset 0 0 40vh rgba(0,0,0,.35);
-    pointer-events:none;
+  /* ===== Lyse flater: «Kommer på scenen» og «Neste kinodag» ===== */
+  .lys-flate{ background:#fff; }
+  .lys-flate .topp{ position:absolute; top:0; left:0; right:0; height:23vh; background:var(--lys); }
+  .lys-flate .hode{
+    position:absolute; top:7.2vh; left:5.7vw; right:5.7vw;
+    display:flex; justify-content:space-between; align-items:flex-end;
   }
+  .lys-flate h2{ font-size:4.4vw; line-height:1; color:var(--lilla); }
+  .lys-flate .hode p{ font-size:1.65vw; color:#3b2a47; margin-top:1.1vh; font-weight:300; }
+  .lys-flate .url{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:1.8vw; color:var(--lilla); }
+
+  .kort-rad{ position:absolute; top:30vh; left:5.7vw; right:5.7vw; display:flex; align-items:flex-start; }
+  .kort{
+    width:20.575vw; margin-right:2.1vw;
+    background:#fff; border-radius:.55vw; overflow:hidden;
+    box-shadow:0 1vh 3.2vh rgba(40,10,60,.16);
+  }
+  .kort:last-child{ margin-right:0; }
+  .kort__b{ position:relative; height:11.57vw; background:#2a1838 center/cover no-repeat; }
+  .kort__lapper{ position:absolute; left:0; bottom:0; display:flex; }
+  .kort__lapper span{
+    font-family:'Roboto', sans-serif; font-weight:700; text-transform:uppercase;
+    font-size:1.02vw; letter-spacing:.1vw; padding:.65vh .7vw .55vh;
+  }
+  .kort__stripe{ height:.75vh; }
+  .kort__t{ padding:2.4vh 1.45vw 2.8vh; }
+  .kort__t h3{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:2.1vw; line-height:1.08; color:var(--blekk); }
+  .kort__arr{ font-size:1.25vw; color:var(--graa); margin-top:.8vh; }
+  .kort__d{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:1.3vw; color:var(--lilla); margin-top:2vh; }
+  .kort__s{ margin-top:1.9vh; min-height:4.4vh; }
+  .kort__s .status{ font-size:1.15vw; padding:.65vh .85vw; box-shadow:none; }
+
+  #kinodag{ background:var(--lys); }
+  #kinodag .hode{ display:block; }
+  .kino__kick{ font-family:'Roboto', sans-serif; font-weight:700; font-size:1.35vw; letter-spacing:.22vw; text-transform:uppercase; color:var(--lilla); opacity:.8; margin-bottom:1.3vh; }
+  .filmer{ position:absolute; top:30vh; left:5.7vw; right:5.7vw; display:flex; }
+  .film{
+    -webkit-box-flex:1; flex:1 1 0; min-width:0; max-width:43.4vw;
+    margin-right:2.9vw; height:48vh;
+    display:flex; background:#fff; border-radius:.65vw; overflow:hidden;
+    box-shadow:0 1.1vh 3.7vh rgba(40,10,60,.14);
+  }
+  .film:last-child{ margin-right:0; }
+  .film__b{ width:18.75vw; height:100%; background:#2a1838 center/cover no-repeat; -webkit-flex-shrink:0; flex-shrink:0; }
+  .film__t{ padding:4vh 2.3vw; display:flex; flex-direction:column; min-width:0; }
+  .film__klokke{ font-family:'Roboto Condensed', sans-serif; font-weight:800; font-size:5vw; line-height:1; color:var(--lilla); }
+  .film__t h3{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:2.7vw; line-height:1.05; color:var(--blekk); margin-top:2vh; }
+  .film__meta{ font-size:1.45vw; color:var(--graa); margin-top:1.5vh; line-height:1.35; }
+  .film__bunn{ margin-top:auto; display:flex; align-items:center; }
+  .film__bunn .lapp-film{ font-family:'Roboto', sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.1vw; font-size:1.15vw; padding:.7vh .8vw .6vh; border-radius:.2vw; }
+  .film__pris{ font-weight:700; font-size:1.55vw; color:var(--lilla); margin-left:.95vw; }
+
+  /* ===== Rolige flater: fallback + «Selbu i dag» (mørk lilla som toppen av forsiden) ===== */
+  .calm{ background:linear-gradient(155deg, #51276D 0%, #3a1c4f 45%, var(--lilla-mork) 100%); }
   .fb{
-    position:absolute; top:0; left:0; right:0; bottom:0;
+    position:absolute; top:0; left:0; right:0; bottom:10.2vh;
     display:flex; flex-direction:column;
     align-items:center; justify-content:center;
     text-align:center;
-    padding-bottom:6vh;
   }
-  .emblem{
-    width:2.6vw; height:2.6vw;
-    margin-bottom:4vh;
-    border:.35vh solid var(--gold);
-    -webkit-transform:rotate(45deg); transform:rotate(45deg);
-  }
-  .fb__word{ font-family:'Oswald', sans-serif; font-weight:600; color:#fff; font-size:8vw; line-height:.95; letter-spacing:.06em; }
-  .fb__sub{ font-family:'Oswald', sans-serif; font-weight:400; color:rgba(255,255,255,.72); text-transform:uppercase; letter-spacing:1.1vw; font-size:2vw; margin-top:1.6vh; }
-  .fb__divider{ width:16vw; height:.3vh; margin:5vh 0; background:rgba(255,255,255,.28); }
-  .fb__date{ font-family:'Barlow', sans-serif; font-weight:500; color:rgba(255,255,255,.85); font-size:2.2vw; }
-  .fb__time{ font-family:'Oswald', sans-serif; font-weight:500; color:#fff; font-size:6vw; line-height:1; letter-spacing:.02em; margin-top:.5vh; }
+  .fb__logo{ height:16vh; margin-bottom:4vh; }
+  .fb__divider{ width:16vw; height:.3vh; margin:1vh 0 5vh; background:rgba(230,219,239,.35); }
+  .fb__date{ font-family:'Roboto', sans-serif; font-weight:400; color:var(--lys); font-size:2.2vw; }
+  .fb__time{ font-family:'Roboto Condensed', sans-serif; font-weight:800; color:#fff; font-size:6vw; line-height:1; margin-top:.8vh; }
 
-  /* ===== «Selbu i dag»-slide: vær · buss · beskjeder · NRK =====
-     (gammel nettleser: flex uten gap — avstand via margin) */
-  #vaer{ opacity:1; transition:opacity .7s ease; }
-  #vaer.skjul{ opacity:0; }
+  /* «Selbu i dag»: vær · buss · beskjeder · NRK (flex uten gap: avstand via margin) */
   .dash{
     position:absolute; top:0; left:0; right:0; bottom:0;
-    padding:4.5vh 5vw 14vh 5vw;   /* romslig bunn: buss/NRK skal ikke klemme mot bunnlinja */
+    padding:5.5vh 5.7vw 15vh 5.7vw;
     display:flex; flex-direction:column;
   }
-  .dash .kicker{ margin-bottom:3.5vh; }
+  .dash h2{ font-size:4.4vw; line-height:1; color:#fff; margin-bottom:4.2vh; }
   .dash__kol{ display:flex; flex:1 1 auto; min-height:0; }
   .dash__venstre{ width:54%; padding-right:3vw; display:flex; flex-direction:column; }
   .dash__hoyre{ width:46%; display:flex; flex-direction:column; }
   .dash__label{
-    font-family:'Oswald', sans-serif; font-weight:600;
-    text-transform:uppercase; letter-spacing:.22vw;
-    font-size:1.05vw; color:var(--gold);
+    font-family:'Roboto', sans-serif; font-weight:700;
+    text-transform:uppercase; letter-spacing:.2vw;
+    font-size:1.05vw; color:var(--aksent);
     margin-bottom:1.8vh;
   }
 
-  /* vær (venstre topp) — kompakt, så buss/NRK får plass uten å klemmes ned */
   .vaer__naa{ display:flex; align-items:center; margin-bottom:1.8vh; }
   .vaer__naa img{ width:6vw; height:6vw; }
   .vaer__temp{
-    font-family:'Oswald', sans-serif; font-weight:500;
+    font-family:'Roboto Condensed', sans-serif; font-weight:700;
     font-size:5.2vw; line-height:1; color:#fff;
     margin-left:1.2vw;
   }
   .vaer__kol{ display:flex; }
   .vaer__pkt{
-    width:8.5vw;
-    margin-right:1.1vw;
-    padding:1.3vh 0;
-    border-radius:1.5vh;
-    background:rgba(255,255,255,.08);
+    width:8.5vw; margin-right:1.1vw; padding:1.3vh 0;
+    border-radius:.5vw; background:rgba(255,255,255,.08);
     text-align:center;
   }
   .vaer__pkt .n{
-    font-family:'Oswald', sans-serif; font-weight:500;
-    text-transform:uppercase; letter-spacing:.12vw;
+    font-family:'Roboto', sans-serif; font-weight:700;
+    text-transform:uppercase; letter-spacing:.1vw;
     font-size:.95vw; color:rgba(255,255,255,.75);
   }
   .vaer__pkt img{ width:3.1vw; height:3.1vw; margin:.6vh 0; }
-  .vaer__pkt .t{ font-family:'Oswald', sans-serif; font-weight:600; font-size:1.65vw; color:#fff; }
-  .vaer__pkt .r{ font-family:'Barlow', sans-serif; font-weight:600; font-size:.95vw; color:#9fc6e8; margin-top:.3vh; min-height:1.2vw; }
+  .vaer__pkt .t{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:1.65vw; color:#fff; }
+  .vaer__pkt .r{ font-family:'Roboto', sans-serif; font-weight:500; font-size:.95vw; color:#9fc6e8; margin-top:.3vh; min-height:1.2vw; }
 
-  /* buss (venstre bunn): ett kort per retning — plattformene ligger på hver
-     sin side av veien, så retningen må være utvetydig */
+  /* buss: ett kort per retning, plattformene ligger på hver sin side av veien */
   .buss{ margin-top:auto; padding-top:3vh; }
   .buss__retninger{ display:flex; }
   .buss__retning{
-    flex:1 1 0; min-width:0;
-    margin-right:1.2vw;
+    flex:1 1 0; min-width:0; margin-right:1.2vw;
     padding:2vh 1.4vw 1.8vh 1.4vw;
-    border-radius:1.5vh;
-    background:rgba(255,255,255,.08);
+    border-radius:.5vw; background:rgba(255,255,255,.08);
   }
   .buss__retning:last-child{ margin-right:0; }
   .buss__mot{
-    font-family:'Oswald', sans-serif; font-weight:500;
-    text-transform:uppercase; letter-spacing:.12vw;
-    font-size:1.05vw; color:rgba(255,255,255,.75);
+    font-family:'Roboto', sans-serif; font-weight:700;
+    text-transform:uppercase; letter-spacing:.1vw;
+    font-size:1vw; color:rgba(255,255,255,.75);
     white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
   }
-  .buss__neste{
-    display:flex; align-items:baseline;
-    margin-top:1.2vh;
-  }
+  .buss__neste{ display:flex; align-items:baseline; margin-top:1.2vh; }
   .buss__linje{
-    align-self:center;
-    padding:.4vh .55vw; margin-right:.9vw;
-    border-radius:.8vh;
-    background:var(--gold); color:var(--ink);
-    font-family:'Oswald', sans-serif; font-weight:600;
+    align-self:center; padding:.4vh .55vw; margin-right:.9vw;
+    border-radius:.25vw; background:var(--lys); color:var(--lilla);
+    font-family:'Roboto Condensed', sans-serif; font-weight:700;
     font-size:1.35vw; line-height:1.1;
   }
-  .buss__tid{
-    font-family:'Oswald', sans-serif; font-weight:600;
-    font-size:2.3vw; line-height:1.05; color:#fff;
-    white-space:nowrap;
-  }
-  .buss__tid .rt{
-    display:inline-block; width:.9vh; height:.9vh; margin-left:.5vw;
-    border-radius:50%; background:#7ee08a;
-    vertical-align:middle;
-  }
-  .buss__til{
-    font-family:'Barlow', sans-serif; font-weight:500;
-    font-size:1.1vw; color:rgba(255,255,255,.85);
-    margin-top:.9vh;
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
-  }
-  .buss__deretter{
-    font-family:'Barlow', sans-serif; font-weight:500;
-    font-size:1vw; color:rgba(255,255,255,.55);
-    margin-top:.4vh;
-  }
-  .buss__tom{
-    font-family:'Barlow', sans-serif; font-weight:500;
-    font-size:1.25vw; color:rgba(255,255,255,.6);
-    margin-top:1.4vh;
-  }
+  .buss__tid{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:2.3vw; line-height:1.05; color:#fff; white-space:nowrap; }
+  .buss__tid .rt{ display:inline-block; width:.9vh; height:.9vh; margin-left:.5vw; border-radius:50%; background:#7ee08a; vertical-align:middle; }
+  .buss__til{ font-family:'Roboto', sans-serif; font-weight:400; font-size:1.1vw; color:rgba(255,255,255,.85); margin-top:.9vh; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .buss__deretter{ font-family:'Roboto', sans-serif; font-weight:400; font-size:1vw; color:rgba(255,255,255,.6); margin-top:.4vh; }
+  .buss__tom{ font-family:'Roboto', sans-serif; font-weight:400; font-size:1.25vw; color:rgba(255,255,255,.6); margin-top:1.4vh; }
 
-  /* beskjeder (høyre topp) */
+  /* beskjeder: hvite kort som på nettsiden, avsender som lapp */
   .besk{
-    margin-bottom:2vh; padding:2vh 1.6vw;
-    border-radius:1.5vh;
-    background:rgba(255,255,255,.09);
-    border-left:.4vw solid var(--gold);
+    margin-bottom:2vh; padding:2.2vh 1.6vw;
+    border-radius:.5vw; background:#fff; color:var(--blekk);
+    border-left:.45vw solid var(--lys);
   }
-  .besk--viktig{ background:#8e2a4e; border-left-color:var(--gold); }  /* vinrød m/ lilla undertone — ren rød skar seg mot bakgrunnen */
+  .besk--viktig{ background:#8E1F55; color:#fff; border-left-color:#fff; }
   .besk__avs{
-    font-family:'Oswald', sans-serif; font-weight:600;
-    text-transform:uppercase; letter-spacing:.15vw;
-    font-size:.95vw; color:var(--gold);
-    margin-bottom:.7vh;
+    display:inline-block; margin-bottom:1vh; padding:.45vh .6vw .35vh;
+    border-radius:.2vw; background:var(--lilla); color:#fff;
+    font-family:'Roboto', sans-serif; font-weight:700;
+    text-transform:uppercase; letter-spacing:.1vw; font-size:.9vw;
   }
-  .besk--viktig .besk__avs{ color:rgba(255,255,255,.85); }
-  .besk__tit{ font-family:'Oswald', sans-serif; font-weight:600; font-size:2vw; line-height:1.15; color:#fff; }
-  .besk__tekst{
-    font-family:'Barlow', sans-serif; font-weight:500;
-    font-size:1.35vw; line-height:1.35;
-    color:rgba(255,255,255,.92);
-    margin-top:.8vh;
-  }
+  .besk--viktig .besk__avs{ background:#fff; color:#8E1F55; }
+  .besk__tit{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:2vw; line-height:1.15; }
+  .besk__tekst{ font-family:'Roboto', sans-serif; font-weight:400; font-size:1.35vw; line-height:1.35; color:var(--graa); margin-top:.8vh; }
+  .besk--viktig .besk__tekst{ color:rgba(255,255,255,.92); }
 
-  /* NRK-toppsaker (høyre bunn) */
+  /* NRK-toppsaker */
   .nrk{ margin-top:auto; }
-  .nrk__sak{
-    padding:1.5vh 0;
-    border-bottom:.15vh solid rgba(255,255,255,.14);
-  }
+  .nrk__sak{ padding:1.5vh 0; border-bottom:.15vh solid rgba(255,255,255,.16); }
   .nrk__sak:last-child{ border-bottom:none; }
-  .nrk__kilde{
-    font-family:'Barlow', sans-serif; font-weight:700;
-    text-transform:uppercase; letter-spacing:.05vw;
-    font-size:.9vw; color:var(--gold);
-  }
-  .nrk__tit{
-    font-family:'Barlow', sans-serif; font-weight:600;
-    font-size:1.55vw; line-height:1.25; color:#fff;
-    margin-top:.4vh;
-  }
+  .nrk__kilde{ font-family:'Roboto', sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.08vw; font-size:.9vw; color:var(--aksent); }
+  .nrk__tit{ font-family:'Roboto', sans-serif; font-weight:500; font-size:1.55vw; line-height:1.25; color:#fff; margin-top:.4vh; }
 
-  /* ===== Persistent bunnlinje ===== */
+  /* ===== Bunnlinja: lilla som toppen av nettsiden ===== */
   .footer{
     position:absolute; left:0; right:0; bottom:0;
-    height:8vh;
-    z-index:9;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:0 3vw 1.2vh 3vw;
-    background:none;   /* uttoningen ligger i ::before så den kan være høyere enn tekstlinja */
-    pointer-events:none;
-  }
-  /* Mørk «nedre tredjedel» bak bunnlinja — skiller den fra plakatens egen bunn */
-  .footer:before{
-    content:"";
-    position:absolute; left:0; right:0; bottom:0; top:-5vh;
-    z-index:-1;
-    background:linear-gradient(to top,
-      rgba(12,7,20,.92) 0%,
-      rgba(12,7,20,.82) 35%,
-      rgba(12,7,20,.45) 68%,
-      rgba(12,7,20,0) 100%);
-    pointer-events:none;
-  }
-  .footer__clock{
-    font-family:'Barlow', sans-serif;
-    font-weight:600;
-    font-size:1.5vw;
+    height:10.2vh; z-index:9;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:0 2.9vw;
+    background:var(--lilla);
     color:#fff;
-    letter-spacing:.01em;
-    text-shadow:0 .2vh 1.2vh rgba(0,0,0,.5);
+    pointer-events:none;
   }
-  .footer__dots{ display:flex; align-items:center; }
+  .footer__left{ display:flex; align-items:center; -webkit-flex-shrink:0; flex-shrink:0; }
+  .footer__logo{ height:7.2vh; margin-right:2vw; }
+  .footer__clock{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:1.75vw; color:#fff; white-space:nowrap; }
+  .footer__dots{ display:flex; align-items:center; -webkit-flex-shrink:0; flex-shrink:0; }
   .dot{
-    width:1.05vh; height:1.05vh;
-    margin-left:1.1vh;
-    border-radius:50%;
-    background:rgba(255,255,255,.4);
+    width:1.2vh; height:1.2vh; margin-left:1vh;
+    border-radius:50%; background:rgba(255,255,255,.35);
     transition:width .3s ease, background .3s ease;
   }
-  .dot.is-active{ width:3.4vh; border-radius:1vh; background:var(--gold); }
+  .dot.is-active{ width:3.8vh; border-radius:1vh; background:#fff; }
 
-  /* ===== Vær-chip i bunnlinja ===== */
-  .footer__left{ display:flex; align-items:center; }
-  .footer__vaer{ display:flex; align-items:center; margin-left:1.6vw; }
-  .footer__vaer .fl{
-    font-family:'Barlow', sans-serif; font-weight:500;
-    font-size:1.05vw; color:rgba(255,255,255,.82);
-    margin-right:.4vw; text-shadow:0 .2vh 1.2vh rgba(0,0,0,.5);
-  }
-  .footer__vaer img{ width:1.9vw; height:1.9vw; }
-  .footer__vaer .ft{
-    font-family:'Barlow', sans-serif; font-weight:600;
-    font-size:1.5vw; color:#fff; margin-left:.35vw;
-    text-shadow:0 .2vh 1.2vh rgba(0,0,0,.5);
-  }
+  .footer__vaer{ display:flex; align-items:center; margin-left:2vw; }
+  .footer__vaer .fl{ font-family:'Roboto', sans-serif; font-weight:400; font-size:1.3vw; color:var(--lys); margin-right:.4vw; }
+  .footer__vaer img{ width:2.1vw; height:2.1vw; }
+  .footer__vaer .ft{ font-family:'Roboto', sans-serif; font-weight:700; font-size:1.6vw; color:#fff; margin-left:.35vw; }
 
-  /* ===== NRK-ticker: inline i bunnlinja, mellom vær-chip og prikkene ===== */
+  /* NRK-ticker mellom vær og prikker */
   .ticker{
-    display:none;                 /* vises av body.ticker-paa når nyheter.json har saker */
-    flex:1 1 auto; min-width:0;   /* fyller midten; min-width:0 lar den krympe så uttoning/overflow virker */
+    display:none;
+    flex:1 1 auto; min-width:0;
     align-items:center;
-    height:2.9vh; margin:0 2vw;
+    height:3.4vh; margin:0 2vw; padding-left:1.8vw;
+    border-left:.1vw solid rgba(255,255,255,.25);
     overflow:hidden;
   }
   .ticker-paa .ticker{ display:flex; }
@@ -409,49 +374,55 @@
     -webkit-animation:tickerRull linear infinite;
             animation:tickerRull linear infinite;
   }
-  .ticker__sak{
-    display:inline-flex; align-items:center;
-    padding:0 1.5vw;
-    font-family:'Barlow', sans-serif; font-weight:500;
-    font-size:1.25vw; color:#fff;
-    text-shadow:0 .2vh 1vh rgba(0,0,0,.6);
-  }
-  .ticker__kilde{
-    font-family:'Barlow', sans-serif; font-weight:700;
-    text-transform:uppercase; letter-spacing:.04vw;
-    font-size:.9vw; color:var(--gold); margin-right:.55vw;
-    text-shadow:0 .2vh 1vh rgba(0,0,0,.6);
-  }
-  .ticker__prikk{
-    display:inline-block; width:.55vh; height:.55vh; margin:0 1.5vw;
-    border-radius:50%; background:rgba(216,178,95,.75);
-  }
+  .ticker__sak{ display:inline-flex; align-items:center; padding:0 1.5vw; font-family:'Roboto', sans-serif; font-weight:400; font-size:1.4vw; color:#fff; }
+  .ticker__kilde{ font-family:'Roboto Condensed', sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.1vw; font-size:1vw; color:var(--aksent); margin-right:.6vw; }
+  .ticker__prikk{ display:inline-block; width:.6vh; height:.6vh; margin:0 1.5vw; border-radius:50%; background:var(--aksent); }
   @keyframes tickerRull{
-    from{ -webkit-transform:translateX(0);      transform:translateX(0); }
-    to{   -webkit-transform:translateX(-50%);   transform:translateX(-50%); }
+    from{ -webkit-transform:translateX(0);    transform:translateX(0); }
+    to{   -webkit-transform:translateX(-50%); transform:translateX(-50%); }
   }
 </style>
 </head>
 <body>
 
-<!-- Arrangement/kino-slide (kinematisk) -->
+<!-- Ett arrangement (Tælet, kinoplakat eller plakat med tekst), eller video/plakat i hele flaten -->
 <div class="lag" id="slide" style="display:none">
   <img class="cine__bg" id="bgimg" alt="">
+  <div class="cine__scrim"></div>
   <img class="cine__poster" id="bilde" alt="">
   <video id="video" muted playsinline preload="auto" style="display:none"></video>
-  <div class="cine__scrim"></div>
   <div class="cine__text" id="tekst">
-    <div class="kicker"><span class="kicker__dot"></span><span id="kicker"></span><span class="kat" id="kat" hidden></span><span class="kat" id="kat-fam" hidden>Familie</span></div>
-    <h1 class="title" id="tittel"></h1>
-    <div class="rule" id="rule"></div>
+    <div class="kicker"><span class="kat" id="kat" hidden></span><span class="kat" id="kat-fam" hidden>Familie</span><span id="kicker"></span></div>
+    <h1 class="title overskrift" id="tittel"></h1>
+    <div class="arr" id="arr"></div>
     <div class="when" id="dato"></div>
+    <div class="merker" id="merker"></div>
   </div>
 </div>
 
-<!-- «Selbu i dag»-slide: vær · buss · beskjeder · NRK -->
+<!-- Kommer på scenen: oversikt med kortene fra nettsiden -->
+<div class="lag lys-flate" id="oversikt" style="display:none">
+  <div class="topp"></div>
+  <div class="hode">
+    <div><h2 class="overskrift">Kommer på scenen</h2><p>Teater, konserter og show i Tælet</p></div>
+    <div class="url">taletkultursal.no</div>
+  </div>
+  <div class="kort-rad" id="kort-rad"></div>
+</div>
+
+<!-- Neste kinodag (kino/program.json) -->
+<div class="lag lys-flate" id="kinodag" style="display:none">
+  <div class="hode">
+    <div class="kino__kick">Bygdekinoen i Tælet</div>
+    <h2 class="overskrift" id="kinodag-tittel"></h2>
+  </div>
+  <div class="filmer" id="filmer"></div>
+</div>
+
+<!-- «Selbu i dag»: vær · buss · beskjeder · NRK -->
 <div class="lag calm" id="vaer" style="display:none">
   <div class="dash">
-    <div class="kicker"><span class="kicker__dot"></span>Selbu i dag</div>
+    <h2 class="overskrift">Selbu i dag</h2>
     <div class="dash__kol">
       <div class="dash__venstre">
         <div class="dash__label">Været i Selbu</div>
@@ -476,22 +447,20 @@
 <!-- Fallback -->
 <div class="lag calm" id="fallback">
   <div class="fb">
-    <div class="emblem"></div>
-    <div class="fb__word">TÆLET</div>
-    <div class="fb__sub">Kultursal</div>
+    <img class="fb__logo logo-taelet" alt="Tælet kultursal">
     <div class="fb__divider"></div>
     <div class="fb__date" id="fb-date"></div>
     <div class="fb__time" id="fb-time"></div>
   </div>
 </div>
 
-<!-- Persistent bunnlinje: klokke · vær · NRK-ticker · prikker (alt på én linje) -->
+<!-- Bunnlinja: logo · klokke · vær · NRK-ticker · prikker -->
 <div class="footer">
   <div class="footer__left">
+    <img class="footer__logo logo-taelet" alt="">
     <div class="footer__clock" id="klokke"></div>
     <div class="footer__vaer" id="footer-vaer"></div>
   </div>
-  <!-- NRK-ticker: vises kun når nyheter.json har saker (kilde vises inne i teksten) -->
   <div class="ticker" id="ticker">
     <div class="ticker__mask">
       <div class="ticker__spor" id="ticker-spor"></div>
@@ -535,6 +504,8 @@ var MIN_MELLOM_BUSS = 5;              // hvor ofte avganger hentes på nytt
 var BESKJEDER_FIL = "beskjeder.json"; // same-origin, pushes fra Knuten
 var MIN_MELLOM_BESKJEDER = 5;         // beskjeder skal ut raskt
 var VISNING_FIL = "visning.json";     // same-origin, pushes fra Knuten (visningsstyring)
+var KINO_PROGRAM = "kino/program.json"; // same-origin, kinolista fra Knuten (neste kinodag)
+var LOGO_URL = "https://www.taletkultursal.no/wp-content/uploads/2021/11/Untitled-2.png"; // hvit Tælet-logo fra nettsiden
 var MIN_MELLOM_VISNING = 5;
 /* ========================================== */
 
@@ -628,6 +599,32 @@ function visKategori(s){
   if (k){ fam.style.background = "#FFFFFF"; fam.style.color = k.strek; }
 }
 
+/* Samme regler som kortene på taletkultursal.no: «UTSOLGT:»/«AVLYST:» tas ut av
+   tittelen, arrangøren tas ut når tittelen begynner med den, og billettstatusen
+   står som data-tk-status i beskrivelsen (settes av Knuten). */
+function navnUtenStatus(t){ return t.replace(/^\s*(utsolgt|avlyst)\s*:\s*/i, "").trim(); }
+function arrangorAv(ev){
+  var o = ev.organizer; if (o && !Array.isArray(o)) o = [o];
+  return (o && o[0] && o[0].organizer) ? decodeEntities(o[0].organizer) : "";
+}
+function kortNavn(navn, arr){
+  if (arr && navn.toLowerCase().indexOf(arr.toLowerCase() + ":") === 0) return navn.slice(arr.length + 1).trim();
+  return navn;
+}
+function statusAv(ev, tittel){
+  var x = /data-tk-status="([a-z_]+)"/.exec(ev.description || "");
+  var k = x ? x[1] : "";
+  if (!k){ var m = /^\s*(utsolgt|avlyst)\s*:/i.exec(tittel); if (m) k = m[1].toLowerCase(); }
+  if (k === "utsolgt") return {tekst:"Utsolgt", kl:"ute"};
+  if (k === "avlyst")  return {tekst:"Avlyst", kl:"ute"};
+  if (k === "faa_igjen") return {tekst:"Få billetter igjen", kl:"faa"};
+  if (/gratis/i.test(ev.cost || "")) return {tekst:"Gratis inngang", kl:"gratis"};
+  return null;
+}
+function statusHtml(st){
+  return st ? '<span class="status status--' + st.kl + '">' + esc(st.tekst) + '</span>' : "";
+}
+
 /* --- Tælet Kultursal: åpent The Events Calendar-API --- */
 function hentKultursal(){
   return fetch(KULTURSAL_API, {cache:"no-store"})
@@ -638,13 +635,16 @@ function hentKultursal(){
         return String(ev.slug || "").indexOf(KNUTEN_KINO_SLUG) !== 0;
       }).map(function(ev){
         var k = kategoriAv(ev);
+        var hel = decodeEntities(ev.title), arr = arrangorAv(ev);
         return {
           media: "bilde",
           kategori: "kultursal",
-          kicker: "Tælet Kultursal",
+          kicker: "Tælet kultursal",
           sjanger: k.kat,
           familie: k.familie,
-          tittel: decodeEntities(ev.title),
+          tittel: kortNavn(navnUtenStatus(hel), arr),
+          arr: arr,
+          status: statusAv(ev, hel),
           dato: parseWpDato(ev.start_date),
           medTid: true,
           url: pickImage(ev.image)
@@ -678,6 +678,7 @@ function _tilSlide(navn, url){
   return {
     media: p.erVideo ? "video" : "bilde",
     kategori: "kino",
+    sjanger: "film",
     fullbleed: p.fullbleed,
     kicker: "Bygdekinoen i Selbu",
     tittel: p.tittel,
@@ -760,6 +761,85 @@ function hentPlakater(){
         return a.tittel.localeCompare(b.tittel,"nb");
       });
   });
+}
+
+/* --- «Kommer på scenen»: de fire neste Tælet-arrangementene som kort ---
+   Lages av den samme lista som arrangementslysbildene. */
+function lagOversikt(arr){
+  if (!arr || arr.length < 2) return null;
+  return {media: "oversikt", kategori: "kultursal", kort: arr.slice(0, 4)};
+}
+
+function tegnOversikt(s){
+  var h = "";
+  for (var i = 0; i < s.kort.length; i++){
+    var e = s.kort[i], k = e.sjanger && KATEGORIFARGER[e.sjanger];
+    var lapper = "";
+    if (k){
+      lapper += '<span style="background:' + k.bunn + ';color:' + k.tekst + '">' + esc(k.navn) + '</span>';
+      if (e.familie) lapper += '<span style="background:#fff;color:' + k.strek + '">Familie</span>';
+    }
+    h += '<div class="kort">' +
+         '<div class="kort__b" style="background-image:url(\'' + e.url + '\')">' +
+           (lapper ? '<div class="kort__lapper">' + lapper + '</div>' : '') + '</div>' +
+         '<div class="kort__stripe" style="background:' + (k ? k.strek : "#51276D") + '"></div>' +
+         '<div class="kort__t"><h3>' + esc(e.tittel) + '</h3>' +
+           (e.arr ? '<div class="kort__arr">' + esc(e.arr) + '</div>' : '') +
+           '<div class="kort__d">' + storForbokstav(fmtDato(e.dato, true).replace(/<\/?b>/g, "")) + '</div>' +
+           '<div class="kort__s">' + statusHtml(e.status) + '</div></div>' +
+         '</div>';
+  }
+  document.getElementById("kort-rad").innerHTML = h;
+}
+
+function storForbokstav(t){ return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+
+/* --- Neste kinodag fra kinolista i Knuten (kino/program.json) --- */
+function hentKinodag(){
+  return fetch(KINO_PROGRAM + "?t=" + Date.now(), {cache:"no-store"})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(j){
+      var dager = (j && j.dager) || [];
+      var idag = startenAvIdag();
+      for (var i = 0; i < dager.length; i++){
+        var d = dager[i];
+        if (d.avlyst || d.lukket) continue;
+        var dato = new Date(d.dato + "T00:00:00");
+        if (isNaN(dato) || dato < idag) continue;
+        var f = (d.forestillinger || []).filter(function(x){ return !x.avlyst && !x.lukket; });
+        if (!f.length) continue;
+        return {media: "kinodag", kategori: "kino", dato: dato, filmer: f.slice(0, 2)};
+      }
+      return null;
+    })
+    .catch(function(){ return null; });
+}
+
+function tegnKinodag(s){
+  var idag = startenAvIdag(), d = s.dato;
+  var navn = (d - idag === 0) ? "Kino i kveld"
+           : (d - idag === 86400000) ? "Kino i morgen"
+           : "Neste kinodag: " + DAGER[d.getDay()] + " " + d.getDate() + ". " + MND[d.getMonth()];
+  document.getElementById("kinodag-tittel").textContent = navn;
+  var film = KATEGORIFARGER.film || {bunn:"#E8D44D", tekst:"#1F3A1F"};
+  var h = "";
+  for (var i = 0; i < s.filmer.length; i++){
+    var f = s.filmer[i];
+    var plakat = String(f.plakat || "").replace(/([?&])w=\d+/, "$1w=600");
+    var meta = [];
+    if (f.aldersgrense) meta.push(/^\d+$/.test(f.aldersgrense) ? "Aldersgrense " + f.aldersgrense : f.aldersgrense);
+    if (f.spilletid) meta.push(Math.floor(f.spilletid / 60) + " t " + (f.spilletid % 60) + " min");
+    if (f.undertekst) meta.push(String(f.undertekst).replace(/^2D\s*/, ""));
+    h += '<div class="film">' +
+         '<div class="film__b" style="background-image:url(\'' + plakat + '\')"></div>' +
+         '<div class="film__t"><div class="film__klokke">' + esc(String(f.tid || "").replace(":", ".")) + '</div>' +
+           '<h3>' + esc(f.tittel) + '</h3>' +
+           '<div class="film__meta">' + esc(meta.join(" · ")) + '</div>' +
+           '<div class="film__bunn"><span class="lapp-film" style="background:' + film.bunn + ';color:' + film.tekst + '">Film</span>' +
+             (f.pris ? '<span class="film__pris">Billetter kr ' + esc(f.pris) + '</span>' : '') + '</div>' +
+         '</div></div>';
+  }
+  document.getElementById("filmer").innerHTML = h;
 }
 
 /* --- Været i Selbu (api.met.no / Yr) --- */
@@ -1117,13 +1197,16 @@ function visSlide(n){
   var s = utenfor ? n : slides[n];
   var slideEl = document.getElementById("slide");
   var vaerEl = document.getElementById("vaer");
+  var ovEl = document.getElementById("oversikt");
+  var kdEl = document.getElementById("kinodag");
   var fb = document.getElementById("fallback");
+  var flater = {vaer: vaerEl, oversikt: ovEl, kinodag: kdEl};
   var img = document.getElementById("bilde");
   var bg = document.getElementById("bgimg");
   var vid = document.getElementById("video");
 
   if (!s){
-    _vis(slideEl, false); _vis(vaerEl, false); _vis(fb, true);
+    _vis(slideEl, false); _vis(vaerEl, false); _vis(ovEl, false); _vis(kdEl, false); _vis(fb, true);
     planleggNeste(sekunderPerSlide());
     return;
   }
@@ -1140,20 +1223,24 @@ function visSlide(n){
   _vis(fb, false);
   slideEl.classList.add("skjul");
   vaerEl.classList.add("skjul");
+  ovEl.classList.add("skjul");
+  kdEl.classList.add("skjul");
 
   setTimeout(function(){
     vid.pause(); vid.onended = null; vid.removeAttribute("src"); vid.load();
     img.onload = null; img.onerror = null;
 
-    if (s.media === "vaer"){
+    for (var f in flater) if (f !== s.media) _vis(flater[f], false);
+    if (flater[s.media]){
       _vis(slideEl, false);
-      tegnVaer(s);
-      _vis(vaerEl, true);
-      vaerEl.classList.remove("skjul");
+      if (s.media === "vaer") tegnVaer(s);
+      else if (s.media === "oversikt") tegnOversikt(s);
+      else tegnKinodag(s);
+      _vis(flater[s.media], true);
+      flater[s.media].classList.remove("skjul");
       planleggNeste(sekunderPerSlide());
       forhandslastNeste(n);
     } else if (s.media === "video"){
-      _vis(vaerEl, false);
       slideEl.classList.add("fullmedia");
       img.style.display = "none"; bg.style.display = "none";
       vid.style.display = "block";
@@ -1169,7 +1256,6 @@ function visSlide(n){
       slideEl.classList.remove("skjul");
       forhandslastNeste(n);
     } else {
-      _vis(vaerEl, false);
       slideEl.classList.toggle("fullmedia", !!s.fullbleed);
       vid.style.display = "none";
 
@@ -1189,9 +1275,12 @@ function visSlide(n){
           bg.style.display = "block";
           document.getElementById("kicker").textContent = s.kicker;
           visKategori(s);
-          document.getElementById("tittel").textContent = s.tittel;
-          document.getElementById("dato").innerHTML = s.dato ? fmtDato(s.dato, s.medTid) : "";
-          _vis(document.getElementById("rule"), true);
+          var tEl = document.getElementById("tittel"), tl = (s.tittel || "").length;
+          tEl.textContent = s.tittel;
+          tEl.className = "title overskrift " + (tl <= 14 ? "t-xl" : tl <= 26 ? "" : tl <= 40 ? "t-m" : "t-s");
+          document.getElementById("arr").textContent = s.arr || "";
+          document.getElementById("dato").innerHTML = s.dato ? storForbokstav(fmtDato(s.dato, s.medTid)) : "";
+          document.getElementById("merker").innerHTML = statusHtml(s.status);
           // restart inn-animasjonen på teksten
           var tekst = document.getElementById("tekst");
           tekst.classList.remove("anim");
@@ -1290,8 +1379,11 @@ function nesteSlide(){
 }
 
 function lastData(){
-  Promise.all([hentKategorifarger().then(hentKultursal), hentPlakater(), hentVaer()]).then(function(res){
-    var ny = res[0].concat(res[1]);
+  Promise.all([hentKategorifarger().then(hentKultursal), hentPlakater(), hentVaer(), hentKinodag()]).then(function(res){
+    var ov = lagOversikt(res[0]);
+    var ny = (ov ? [ov] : []).concat(res[0]);   // «Kommer på scenen» først, så hvert arrangement
+    if (res[3]) ny.push(res[3]);                // neste kinodag foran kinoplakatene
+    ny = ny.concat(res[1]);
     if (res[2]) ny.push(res[2]);   // «Selbu i dag» sist i runden
     alleSlides = ny;
     filtrerSlides(true);
@@ -1302,11 +1394,19 @@ function lastData(){
 function oppdaterKlokke(){
   var n = new Date();
   var dag = DAGER[n.getDay()] + " " + n.getDate() + ". " + MND[n.getMonth()];
-  var tid = p2(n.getHours()) + ":" + p2(n.getMinutes());
+  var tid = p2(n.getHours()) + "." + p2(n.getMinutes());
   document.getElementById("klokke").textContent = dag + " · " + tid;
   document.getElementById("fb-date").textContent = dag;
   document.getElementById("fb-time").textContent = tid;
 }
+
+(function(){
+  var l = document.querySelectorAll(".logo-taelet");
+  for (var i = 0; i < l.length; i++){
+    l[i].onerror = function(){ this.style.display = "none"; };
+    l[i].src = LOGO_URL;
+  }
+})();
 
 try { idx = parseInt(localStorage.getItem("infoskjerm_idx") || "0", 10) || 0; } catch(e){}
 
