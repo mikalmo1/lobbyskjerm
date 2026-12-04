@@ -201,25 +201,29 @@
   .kort__s{ margin-top:1.9vh; min-height:4.4vh; }
   .kort__s .status{ font-size:1.15vw; padding:.65vh .85vw; box-shadow:none; }
 
-  #kinodag{ background:var(--lys); }
+  /* Neste kinodag i kinoprofilen: kinonatt, salong-kort og lyskaster-gul */
+  #kinodag{ background:#1D1424; }
   #kinodag .hode{ display:block; }
-  .kino__kick{ font-family:'Roboto', sans-serif; font-weight:700; font-size:1.35vw; letter-spacing:.22vw; text-transform:uppercase; color:var(--lilla); opacity:.8; margin-bottom:1.3vh; }
+  #kinodag h2{ color:#fff; }
+  .kino__straaler{ position:absolute; top:0; right:0; width:100vw; height:100vh; }
+  .kino__kick{ font-family:'Roboto', sans-serif; font-weight:700; font-size:1.35vw; letter-spacing:.22vw; text-transform:uppercase; color:#F2C14E; margin-bottom:1.3vh; }
+  .kino__samarbeid{ position:absolute; left:5.7vw; bottom:13.2vh; font-family:'Roboto', sans-serif; font-weight:400; font-size:1.15vw; letter-spacing:.12vw; text-transform:uppercase; color:#ADA688; }
   .filmer{ position:absolute; top:30vh; left:5.7vw; right:5.7vw; display:flex; }
   .film{
     -webkit-box-flex:1; flex:1 1 0; min-width:0; max-width:43.4vw;
     margin-right:2.9vw; height:48vh;
-    display:flex; background:#fff; border-radius:.65vw; overflow:hidden;
-    box-shadow:0 1.1vh 3.7vh rgba(40,10,60,.14);
+    display:flex; background:#2C153C; border-radius:.65vw; overflow:hidden;
+    box-shadow:0 1.1vh 3.7vh rgba(0,0,0,.35);
   }
   .film:last-child{ margin-right:0; }
-  .film__b{ width:18.75vw; height:100%; background:#2a1838 center/cover no-repeat; -webkit-flex-shrink:0; flex-shrink:0; }
+  .film__b{ width:18.75vw; height:100%; background:#140d1a center/cover no-repeat; -webkit-flex-shrink:0; flex-shrink:0; }
   .film__t{ padding:4vh 2.3vw; display:flex; flex-direction:column; min-width:0; }
-  .film__klokke{ font-family:'Roboto Condensed', sans-serif; font-weight:800; font-size:5vw; line-height:1; color:var(--lilla); }
-  .film__t h3{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:2.7vw; line-height:1.05; color:var(--blekk); margin-top:2vh; }
-  .film__meta{ font-size:1.45vw; color:var(--graa); margin-top:1.5vh; line-height:1.35; }
+  .film__klokke{ font-family:'Roboto Condensed', sans-serif; font-weight:800; font-size:5vw; line-height:1; color:#F2C14E; }
+  .film__t h3{ font-family:'Roboto Condensed', sans-serif; font-weight:700; font-size:2.7vw; line-height:1.05; color:#fff; margin-top:2vh; }
+  .film__meta{ font-size:1.45vw; color:#DBCCE8; margin-top:1.5vh; line-height:1.35; }
   .film__bunn{ margin-top:auto; display:flex; align-items:center; }
   .film__bunn .lapp-film{ font-family:'Roboto', sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.1vw; font-size:1.15vw; padding:.7vh .8vw .6vh; border-radius:.2vw; }
-  .film__pris{ font-weight:700; font-size:1.55vw; color:var(--lilla); margin-left:.95vw; }
+  .film__pris{ font-weight:700; font-size:1.55vw; color:#F8E3A8; margin-left:.95vw; }
 
   /* ===== Rolige flater: fallback + «Selbu i dag» (mørk lilla som toppen av forsiden) ===== */
   .calm{ background:linear-gradient(155deg, #51276D 0%, #3a1c4f 45%, var(--lilla-mork) 100%); }
@@ -412,11 +416,13 @@
 
 <!-- Neste kinodag (kino/program.json) -->
 <div class="lag lys-flate" id="kinodag" style="display:none">
+  <svg class="kino__straaler" viewBox="0 0 1000 1000" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><g stroke="#ADA688" stroke-width="1.6" opacity=".35"><line x1="1000" y1="0" x2="878" y2="1395"/><line x1="1000" y1="0" x2="721" y2="1372"/><line x1="1000" y1="0" x2="567" y2="1331"/><line x1="1000" y1="0" x2="419" y2="1274"/><line x1="1000" y1="0" x2="279" y2="1200"/><line x1="1000" y1="0" x2="148" y2="1111"/><line x1="1000" y1="0" x2="27" y2="1007"/><line x1="1000" y1="0" x2="-80" y2="891"/><line x1="1000" y1="0" x2="-174" y2="762"/><line x1="1000" y1="0" x2="-253" y2="625"/><line x1="1000" y1="0" x2="-316" y2="479"/><line x1="1000" y1="0" x2="-361" y2="327"/><line x1="1000" y1="0" x2="-390" y2="171"/></g></svg>
   <div class="hode">
-    <div class="kino__kick">Bygdekinoen i Tælet</div>
+    <div class="kino__kick">Kino i Selbu</div>
     <h2 class="overskrift" id="kinodag-tittel"></h2>
   </div>
   <div class="filmer" id="filmer"></div>
+  <div class="kino__samarbeid">I samarbeid med Bygdekinoen</div>
 </div>
 
 <!-- «Selbu i dag»: vær · buss · beskjeder · NRK -->
@@ -562,7 +568,7 @@ var KATEGORIFARGER = {
   foredrag: {navn:"Foredrag og debatt", bunn:"#34507E", tekst:"#FFFFFF", strek:"#34507E"},
   kunst:    {navn:"Kunst og utstilling", bunn:"#8E1F55", tekst:"#FFFFFF", strek:"#8E1F55"},
   treff:    {navn:"Treff", bunn:"#4A6A23", tekst:"#FFFFFF", strek:"#4A6A23"},
-  film:     {navn:"Film", bunn:"#E8D44D", tekst:"#1F3A1F", strek:"#1F3A1F"}
+  film:     {navn:"Film", bunn:"#F2C14E", tekst:"#1D1424", strek:"#1D1424"}
 };
 function hentKategorifarger(){
   return fetch(KNUTEN_OPPSETT_API, {cache:"no-store"})
@@ -821,7 +827,7 @@ function tegnKinodag(s){
            : (d - idag === 86400000) ? "Kino i morgen"
            : "Neste kinodag: " + DAGER[d.getDay()] + " " + d.getDate() + ". " + MND[d.getMonth()];
   document.getElementById("kinodag-tittel").textContent = navn;
-  var film = KATEGORIFARGER.film || {bunn:"#E8D44D", tekst:"#1F3A1F"};
+  var film = KATEGORIFARGER.film || {bunn:"#F2C14E", tekst:"#1D1424"};
   var h = "";
   for (var i = 0; i < s.filmer.length; i++){
     var f = s.filmer[i];
