@@ -128,10 +128,10 @@
      "avlyst_grunn": null,
      "lukket": false,
      "lukket_notat": null,
-     "plakat": null,
-     "still": null,
-     "omtale": null,
-     "filmside": null
+     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/4a391779fcb202435324f99aee3705235d536530-1240x1754.jpg?w=240&auto=format",
+     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/72975607d95e15524bf4e70c6345d9311496bb10-4000x1853.webp?w=960&auto=format",
+     "omtale": "«Bygd på kjærlighet» er basert på de virkelige hendelsene som førte til at Pizza Grandiosa så dagens lys. Filmen tar oss med tilbake til 80-tallet, der en gjeng vestlendinger nekter å føye seg, og heller bestemmer seg for å stå sammen og…",
+     "filmside": "https://www.bygdekinoen.no/film/NOR20240712"
     }
    ]
   },
@@ -191,5 +191,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-04T12:00"
+ "oppdatert": "2026-12-04T15:00"
 }
