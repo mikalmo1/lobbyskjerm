@@ -7,8 +7,9 @@
 
 <!--
   Infoskjerm for lobbyskjermen (Samsung S6/MagicInfo, 1920×1080).
-  Design: Tælet-drakten fra taletkultursal.no (Mikal 04.12.2026): signaturlilla,
-  lys lilla, Roboto Condensed/Roboto og lilla bunnlinje. Skrevet for GAMMEL nettleser
+  Design: Tælets grafiske profil (Mikal 07.12.2026, forslag A): signaturlilla,
+  lys lilla grunn med hvite kort, Jost, 4 px hjørner og lilla bunnlinje med
+  messing hårstrek. Se stilblokken tk-profil-071226. Skrevet for GAMMEL nettleser
   (~Chromium 56): ingen grid, flex-gap, inset, aspect-ratio, clamp().
 
   Innhold (hentes dynamisk):
@@ -46,7 +47,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
   /* Tælet-drakten (Mikal 04.12.2026): samme farger og skrift som taletkultursal.no.
@@ -386,6 +387,130 @@
     to{   -webkit-transform:translateX(-50%); transform:translateX(-50%); }
   }
 </style>
+<style id="tk-profil-071226">
+/* Grafisk profil (Mikal 07.12.2026, forslag A «Nettstedet»): Jost, ny logo, 4 px,
+   stikkord, kortstil B, lys lilla grunn på oversiktene. Overstyrer reglene over. */
+/* ===== Tælet grafisk profil (felles for A/B/C): Jost, hjørneregelen, stikkord, kortstil B, ny logo ===== */
+body, body *{ font-family:'Jost', Arial, sans-serif !important; }
+body{ font-weight:400; letter-spacing:0; }
+.overskrift{ font-weight:600; letter-spacing:0; }
+.title{ line-height:1.02; font-size:4.1vw; }
+.title.t-xl{ font-size:5vw; } .title.t-m{ font-size:3.4vw; } .title.t-s{ font-size:2.9vw; }
+.arr{ font-weight:400; font-size:1.7vw; }
+.when{ font-weight:500; font-size:2.2vw; }
+.when b{ font-weight:600; }
+
+/* Stikkord: rett strek 36 px foran, versaler sperret */
+.kicker{ font-weight:600; font-size:1.05vw; letter-spacing:.24em; }
+.kicker:before{ content:""; display:block; width:1.9vw; height:.2vh; background:currentColor; margin-right:.8vw; -webkit-order:-2; order:-2; }
+#kicker{ -webkit-order:-1; order:-1; margin-right:1.2vw; }
+.kat{ font-weight:600; font-size:.95vw; letter-spacing:.12em; border-radius:.21vw; box-shadow:none; padding:.7vh .7vw .6vh; }
+#kat-fam{ margin-left:0; }
+
+/* Lapper: 4 px, Gratis med ramme som på nettstedet */
+.status{ border-radius:.21vw; font-weight:600; font-size:1.25vw; padding:.9vh 1vw; }
+.status--ute{ background:#1D1424; color:#fff; box-shadow:none; }
+.status--faa{ background:#fff; color:#80602F; box-shadow:inset 0 0 0 .1vw #B4884D; }
+.status--faa:before{ background:#B4884D; }
+.status--gratis{ background:transparent; color:#51276D; box-shadow:inset 0 0 0 .1vw #51276D; }
+#slide .status--ute{ background:#fff; color:#1D1424; }
+#slide .status--faa{ background:transparent; color:#D9BE8C; box-shadow:inset 0 0 0 .1vw #D9BE8C; }
+#slide .status--faa:before{ background:#D9BE8C; }
+#slide .status--gratis{ color:#fff; box-shadow:inset 0 0 0 .1vw rgba(255,255,255,.75); }
+
+/* Arrangementskortene: kortstil B fra nettstedet */
+.kort{ border-radius:.21vw; box-shadow:0 1.6vh 3.6vh -1.6vh rgba(44,21,60,.42); }
+.kort__lapper span{ font-weight:600; font-size:.85vw; letter-spacing:.12em; }
+.kort__stripe{ height:.55vh; }
+.kort__t{ padding:2.2vh 1.3vw 2.4vh; }
+.kort__t h3{ font-weight:500; font-size:1.7vw; line-height:1.22; color:#51276D; }
+.kort__arr{ font-size:1.1vw; color:#6E6378; margin-top:.6vh; }
+.kort__d{ margin-top:1.8vh; padding-top:1.5vh; border-top:.1vh solid #E6DBEF; font-weight:500; font-size:1vw; letter-spacing:.08em; text-transform:uppercase; color:#80602F; }
+.kort__s{ margin-top:1.5vh; }
+.kort__s .status{ font-size:.95vw; padding:.6vh .7vw; }
+.kort__s .status--faa{ box-shadow:inset 0 0 0 .1vw #B4884D; }
+.kort__s .status--gratis{ box-shadow:inset 0 0 0 .1vw #51276D; }
+
+/* Kino: profilen står, bare skrift og hjørner */
+.film{ border-radius:.21vw; }
+.film__klokke{ font-weight:600; }
+.film__t h3{ font-weight:500; }
+.film__bunn .lapp-film{ border-radius:.21vw; font-weight:600; }
+.kino__kick{ font-weight:600; font-size:1.05vw; letter-spacing:.24em; display:flex; align-items:center; }
+.kino__kick:before{ content:""; display:block; width:1.9vw; height:.2vh; background:currentColor; margin-right:.8vw; }
+
+/* «Selbu i dag» */
+.vaer__pkt, .buss__retning, .besk{ border-radius:.21vw; }
+.buss__linje, .besk__avs{ border-radius:.21vw; font-weight:600; }
+.vaer__temp, .buss__tid{ font-weight:600; }
+.besk__tit{ font-weight:500; }
+.dash__label, .nrk__kilde, .buss__mot, .vaer__pkt .n{ font-weight:600; letter-spacing:.2em; }
+.dash__label{ display:flex; align-items:center; font-size:1vw; }
+.dash__label:before{ content:""; display:block; width:1.9vw; height:.2vh; background:currentColor; margin-right:.8vw; }
+
+/* Bunnlinja: signaturlilla med messing hårstrek, ny liggende logo */
+.footer{ border-top:.2vh solid #B4884D; }
+.footer__logo{ height:4.6vh; margin-right:2.2vw; }
+.footer__clock{ font-weight:500; }
+.footer__vaer .ft{ font-weight:600; }
+.ticker__kilde{ font-weight:600; letter-spacing:.14em; }
+.dot{ width:1vh; height:1vh; }
+.dot.is-active{ width:1.6vh; height:1.6vh; border-radius:50%; }
+
+/* Reserveside: stående logo */
+.fb__logo{ height:22vh; }
+.fb__divider{ height:.2vh; background:#B4884D; width:9vw; }
+.fb__time{ font-weight:500; }
+/* justeringer etter første runde */
+.kort-rad{ top:31vh; }
+.kort__t h3{ font-size:1.85vw; }
+.kort__d{ font-size:.9vw; letter-spacing:.04em; white-space:nowrap; }
+.dash{ padding-top:4.6vh; }
+.dash h2{ margin-bottom:3.2vh; }
+.nrk__tit{ font-size:1.4vw; }
+.nrk__sak{ padding:1.2vh 0; }
+.buss__mot{ letter-spacing:.06em; }
+/* ===== A «Nettstedet»: lys lilla grunn med hvite kort på oversiktene, mørk lilla scene på arrangementene ===== */
+.lys-flate, #oversikt{ background:#E6DBEF; }
+#oversikt .topp{ display:none; }
+#oversikt .hode{ top:6.5vh; }
+#oversikt h2{ color:#51276D; font-size:4vw; }
+#oversikt h2:before, #vaer h2:before{ content:"Program"; display:block; margin-bottom:1.6vh; padding-left:2.7vw; font-size:1.05vw; font-weight:600; letter-spacing:.24em; color:#7C5599;
+  background:linear-gradient(#7C5599,#7C5599) left center/1.9vw .2vh no-repeat; }
+#oversikt .hode p{ color:#3A2A47; font-size:1.5vw; }
+#oversikt .url{ font-weight:600; font-size:1.5vw; }
+
+#slide{ background:#1D1424; }
+.cine__scrim{ background:linear-gradient(to right, rgba(29,20,36,.97) 0%, rgba(29,20,36,.86) 40%, rgba(29,20,36,.4) 100%); }
+.kicker{ color:#CDBADD; }
+
+/* Selbu i dag på lys lilla, hvite kort */
+#vaer.calm{ background:#E6DBEF; }
+#vaer h2{ color:#51276D; font-size:4vw; }
+#vaer h2:before{ content:"Velkommen til Tælet"; }
+#vaer .dash__label{ color:#7C5599; }
+#vaer .vaer__temp{ color:#51276D; }
+#vaer .vaer__pkt, #vaer .buss__retning{ background:#fff; box-shadow:0 1.6vh 3.6vh -1.6vh rgba(44,21,60,.42); }
+#vaer .vaer__pkt .n, #vaer .buss__mot{ color:#6E6378; }
+#vaer .vaer__pkt .t, #vaer .buss__tid{ color:#51276D; }
+#vaer .vaer__pkt .r{ color:#22477D; }
+#vaer .buss__linje{ background:#51276D; color:#fff; }
+#vaer .buss__til, #vaer .buss__deretter{ color:#6E6378; }
+#vaer .besk{ border-left:none; box-shadow:0 1.6vh 3.6vh -1.6vh rgba(44,21,60,.42); }
+#vaer .besk__tit{ color:#51276D; }
+#vaer .besk__tekst{ color:#3A2A47; }
+#vaer .nrk__sak{ border-bottom-color:rgba(81,39,109,.18); }
+#vaer .nrk__kilde{ color:#7C5599; }
+#vaer .nrk__tit{ color:#1D1424; }
+#vaer .vaer__naa img, #vaer .vaer__pkt img{ -webkit-filter:drop-shadow(0 0 .1vw rgba(0,0,0,.15)); filter:drop-shadow(0 0 .1vw rgba(0,0,0,.15)); }
+
+#fallback.calm{ background:#51276D; }
+
+/* Neste kinodag: Knutens stående bilder er 9:16. Flaten har samme forhold, og
+   bildet vises helt (contain), så Bygdekinoens plakater (ca. 0,7) heller ikke kuttes. */
+.film__b{ width:15.19vw; background-size:contain; background-color:#140d1a; }
+
+</style>
 </head>
 <body>
 
@@ -453,7 +578,7 @@
 <!-- Fallback -->
 <div class="lag calm" id="fallback">
   <div class="fb">
-    <img class="fb__logo logo-taelet" alt="Tælet kultursal">
+    <img class="fb__logo" src="logo/taelet-logo-staaende-hvit.svg" alt="Tælet kultursal">
     <div class="fb__divider"></div>
     <div class="fb__date" id="fb-date"></div>
     <div class="fb__time" id="fb-time"></div>
@@ -511,7 +636,7 @@ var BESKJEDER_FIL = "beskjeder.json"; // same-origin, pushes fra Knuten
 var MIN_MELLOM_BESKJEDER = 5;         // beskjeder skal ut raskt
 var VISNING_FIL = "visning.json";     // same-origin, pushes fra Knuten (visningsstyring)
 var KINO_PROGRAM = "kino/program.json"; // same-origin, kinolista fra Knuten (neste kinodag)
-var LOGO_URL = "https://www.taletkultursal.no/wp-content/uploads/2021/11/Untitled-2.png"; // hvit Tælet-logo fra nettsiden
+var LOGO_URL = "logo/taelet-logo-liggende-hvit.svg"; // liggende hvit vektorlogo (logopakken 05.12.2026)
 var MIN_MELLOM_VISNING = 5;
 /* ========================================== */
 
