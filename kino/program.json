@@ -153,6 +153,14 @@
    ]
   },
   {
+   "dato": "2027-02-03",
+   "avlyst": false,
+   "avlyst_grunn": null,
+   "lukket": false,
+   "lukket_notat": null,
+   "forestillinger": []
+  },
+  {
    "dato": "2027-02-10",
    "avlyst": false,
    "avlyst_grunn": null,
@@ -179,6 +187,22 @@
      "filmside": "https://www.bygdekinoen.no/film/NOR20240712"
     }
    ]
+  },
+  {
+   "dato": "2027-03-17",
+   "avlyst": false,
+   "avlyst_grunn": null,
+   "lukket": false,
+   "lukket_notat": null,
+   "forestillinger": []
+  },
+  {
+   "dato": "2027-03-31",
+   "avlyst": false,
+   "avlyst_grunn": null,
+   "lukket": false,
+   "lukket_notat": null,
+   "forestillinger": []
   },
   {
    "dato": "2027-04-07",
@@ -212,5 +236,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-08T12:00"
+ "oppdatert": "2026-12-08T13:16"
 }
