@@ -79,7 +79,7 @@
      "id": 50025,
      "tid": "17:00",
      "tittel": "Avengers: Doomsday",
-     "aldersgrense": null,
+     "aldersgrense": "12",
      "spilletid": 150,
      "undertekst": "2D Original tale Norsk tekst",
      "pris": 110,
@@ -196,5 +196,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-04T16:25"
+ "oppdatert": "2026-12-08T07:00"
 }
