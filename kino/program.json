@@ -144,11 +144,11 @@
      "avlyst_grunn": null,
      "lukket": false,
      "lukket_notat": null,
-     "plakat": null,
+     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/13a51af98dd2cb889adf17daa9228dfcd59e6919-954x1350.jpg?w=240&auto=format",
      "plakat_fil": null,
-     "still": null,
-     "omtale": null,
-     "filmside": null
+     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/6964272218c85b2067a4d587d126be6371d60f25-2056x1080.jpg?w=960&auto=format",
+     "omtale": "Red møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.",
+     "filmside": "https://www.bygdekinoen.no/film/EDI20250282"
     }
    ]
   },
@@ -179,30 +179,6 @@
      "filmside": "https://www.bygdekinoen.no/film/NOR20240712"
     }
    ]
-  },
-  {
-   "dato": "2027-02-24",
-   "avlyst": true,
-   "avlyst_grunn": "Vinterferie",
-   "lukket": false,
-   "lukket_notat": null,
-   "forestillinger": []
-  },
-  {
-   "dato": "2027-03-10",
-   "avlyst": true,
-   "avlyst_grunn": "Tælet er opptatt",
-   "lukket": false,
-   "lukket_notat": null,
-   "forestillinger": []
-  },
-  {
-   "dato": "2027-03-24",
-   "avlyst": true,
-   "avlyst_grunn": "Påskeferie",
-   "lukket": false,
-   "lukket_notat": null,
-   "forestillinger": []
   },
   {
    "dato": "2027-04-07",
@@ -236,5 +212,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-08T10:00"
+ "oppdatert": "2026-12-08T12:00"
 }
