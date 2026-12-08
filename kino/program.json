@@ -102,7 +102,27 @@
    "avlyst_grunn": null,
    "lukket": false,
    "lukket_notat": null,
-   "forestillinger": []
+   "forestillinger": [
+    {
+     "id": 50522,
+     "tid": "18:00",
+     "tittel": "ViQueens",
+     "aldersgrense": "6",
+     "spilletid": 90,
+     "undertekst": "2D Norsk tale Norsk tekst",
+     "pris": 110,
+     "billettlenke": "https://kinologg.kino.no/nettsalg/50522",
+     "avlyst": false,
+     "avlyst_grunn": null,
+     "lukket": false,
+     "lukket_notat": null,
+     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/65622ce194232cf8a9c56925a49376d556318e2c-1500x2121.webp?w=240&auto=format",
+     "plakat_fil": null,
+     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/c511e479e6a71b55c54ca13961970eaa273a417e-3840x2160.jpg?w=960&auto=format",
+     "omtale": "I vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.Reisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass.",
+     "filmside": "https://www.bygdekinoen.no/film/EDI20240230"
+    }
+   ]
   },
   {
    "dato": "2027-01-27",
@@ -110,7 +130,27 @@
    "avlyst_grunn": null,
    "lukket": false,
    "lukket_notat": null,
-   "forestillinger": []
+   "forestillinger": [
+    {
+     "id": 50526,
+     "tid": "18:00",
+     "tittel": "Angry Birds 3",
+     "aldersgrense": "A",
+     "spilletid": 97,
+     "undertekst": "2D Norsk tale Norsk tekst",
+     "pris": 110,
+     "billettlenke": null,
+     "avlyst": false,
+     "avlyst_grunn": null,
+     "lukket": false,
+     "lukket_notat": null,
+     "plakat": null,
+     "plakat_fil": null,
+     "still": null,
+     "omtale": null,
+     "filmside": null
+    }
+   ]
   },
   {
    "dato": "2027-02-10",
@@ -196,5 +236,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-08T07:00"
+ "oppdatert": "2026-12-08T10:00"
 }
