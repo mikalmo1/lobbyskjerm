@@ -3,53 +3,6 @@
  "programlenke": "https://www.bygdekinoen.no/#selbu",
  "dager": [
   {
-   "dato": "2026-12-09",
-   "avlyst": false,
-   "avlyst_grunn": null,
-   "lukket": false,
-   "lukket_notat": null,
-   "forestillinger": [
-    {
-     "id": 49905,
-     "tid": "18:00",
-     "tittel": "Hexe: det magiske riket",
-     "aldersgrense": "6",
-     "spilletid": 109,
-     "undertekst": "2D Norsk tale Norsk tekst",
-     "pris": 110,
-     "billettlenke": "https://kinologg.kino.no/nettsalg/49905",
-     "avlyst": false,
-     "avlyst_grunn": null,
-     "lukket": false,
-     "lukket_notat": null,
-     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/d6b42d3b81d0c248e28b50f1d622679220f7270f-1440x2057.jpg?w=240&auto=format",
-     "plakat_fil": "49905_39.jpg",
-     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/e192e60fc9cf35acebc2c1fd2546d6ceb28fab95-3840x2058.jpg?w=960&auto=format",
-     "omtale": "Billie er en impulsiv og ukonvensjonell tenåringsjente. En dag oppdager hun hemmelige magiske evner som kaster henne inn i en spektakulær reise til et enormt, magisk rike kalt Hexe.",
-     "filmside": "https://www.bygdekinoen.no/film/EDI20251212"
-    },
-    {
-     "id": 49993,
-     "tid": "20:00",
-     "tittel": "Focker In-Law",
-     "aldersgrense": "6",
-     "spilletid": 105,
-     "undertekst": "2D Original tale Norsk tekst",
-     "pris": 130,
-     "billettlenke": "https://kinologg.kino.no/nettsalg/49993",
-     "avlyst": false,
-     "avlyst_grunn": null,
-     "lukket": false,
-     "lukket_notat": null,
-     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/c103dfec09c25b19ec70e6c5c3fe406a0ca4296d-1500x2122.webp?w=240&auto=format",
-     "plakat_fil": "49993_40.jpg",
-     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/bc0228543ed4ae656c6dd93c9a24af4000119f14-4000x2667.webp?w=960&auto=format",
-     "omtale": "For 26 år siden forsøkte Greg Focker (Ben Stiller) iherdig å bli akseptert inn i familien av den strenge svigerfaren, Jack (Robert De Niro), i Meet the Parents.",
-     "filmside": "https://www.bygdekinoen.no/film/EDI20250806"
-    }
-   ]
-  },
-  {
    "dato": "2026-12-27",
    "avlyst": false,
    "avlyst_grunn": null,
@@ -230,11 +183,11 @@
   }
  ],
  "hero": {
-  "dato": "2026-12-09",
+  "dato": "2026-12-27",
   "bilder": {
-   "49905": "2026-12-09_49905_32.jpg",
-   "49993": "2026-12-09_49993_33.jpg"
+   "49522": "2026-12-27_49522_36.jpg",
+   "50025": "2026-12-27_50025_37.jpg"
   }
  },
- "oppdatert": "2026-12-09T13:25"
+ "oppdatert": "2026-12-10T00:00"
 }
