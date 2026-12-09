@@ -139,7 +139,7 @@
      "spilletid": 97,
      "undertekst": "2D Norsk tale Norsk tekst",
      "pris": 110,
-     "billettlenke": null,
+     "billettlenke": "https://kinologg.kino.no/nettsalg/50526",
      "avlyst": false,
      "avlyst_grunn": null,
      "lukket": false,
@@ -236,5 +236,5 @@
    "49993": "2026-12-09_49993_33.jpg"
   }
  },
- "oppdatert": "2026-12-08T13:25"
+ "oppdatert": "2026-12-09T12:00"
 }
