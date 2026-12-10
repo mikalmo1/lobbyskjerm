@@ -1,15 +1,35 @@
 {
- "oppdatert": "2026-12-09T23:17:42Z",
+ "oppdatert": "2026-12-10T11:25:58Z",
  "saker": [
+  {
+   "tittel": "Kaos i Trondheim før budsjettdebatt: – Ikke bra for blodtrykket",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/kaos-i-trondheim-for-budsjettdebatt-ikke-bra-for-blodtrykket-1535566"
+  },
+  {
+   "tittel": "Avslører «tukling» med ballen før kamp – gøymde seg med pumpespiss",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/sport/camilla-herrem-fortel-om-tukling-med-ballen-for-kamp-i-handball-1.18093107"
+  },
+  {
+   "tittel": "E6 er stengt etter frontkollisjon",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/e6-er-stengt-etter-frontkollisjon-1535562"
+  },
+  {
+   "tittel": "Glimt-stjernene i villrede over skrekktall: – Det er veldig merkelig",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/sport/glimt-stjernene-i-villrede-over-skrekktall_-_-det-er-veldig-merkelig-1.18095400"
+  },
   {
    "tittel": "Snudde i tunnel i 110-sone: Kvinne mista lappen",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/artikkel/snudde-i-tunnel-i-110-sone-kvinne-mista-lappen-1535538"
   },
   {
-   "tittel": "Ødegaard-mål i Mbappé-show: – Det er bare latterlig",
+   "tittel": "Lønn veg tyngst når unge vel utdanning: – Eit trist utgangspunkt",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/sport/arsenal-og-real-madrid-motes-i-mesterligaen-1.18095373"
+   "lenke": "https://www.nrk.no/ostfold/lonn-veg-tyngst-nar-unge-vel-utdanning_-_-eit-trist-utgangspunkt-1.18058303"
   },
   {
    "tittel": "10 år etter kommunekampen: Agnes (93) er glad for at de står på egne ben",
@@ -17,9 +37,9 @@
    "lenke": "https://www.nrk.no/10-ar-etter-kommunekampen-agnes-93-er-glad-for-at-de-star-pa-egne-ben-1.18092203"
   },
   {
-   "tittel": "Knutsen slakter eget lag etter braktap: – Totalt katastrofe",
+   "tittel": "Politiet: Mann skadet av innbruddstyv i Oslo",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/sport/totalslakt-fra-kjetil-knutsen-etter-braktap-i-frankrike_-_-ikke-mesterligaen-verdig-1.18095347"
+   "lenke": "https://www.nrk.no/nyheter/politiet_-mann-skadet-av-innbruddstyv-i-oslo-1.18095398"
   },
   {
    "tittel": "Trøndelag fylkeskommune utsatt for IT-angrep",
@@ -27,9 +47,9 @@
    "lenke": "https://www.nrk.no/artikkel/trondelag-fylkeskommune-utsatt-for-it-angrep-1535498"
   },
   {
-   "tittel": "Holder opplysninger om nye hydrogenferger hemmelig",
+   "tittel": "Ødegaard-mål i Mbappé-show: – Det er bare latterlig",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/trondelag/hydrogenfergene-mellom-bodo-og-lofoten-forsinket-til-2027-1.18036407"
+   "lenke": "https://www.nrk.no/sport/arsenal-og-real-madrid-motes-i-mesterligaen-1.18095373"
   },
   {
    "tittel": "Politiet advarer etter overdoser blant mindreårige",
@@ -37,9 +57,9 @@
    "lenke": "https://www.nrk.no/artikkel/politiet-advarer-etter-overdoser-blant-mindrearige-1535483"
   },
   {
-   "tittel": "Dronning Sonja sykemeldt – deltar ikke på nobelseremonien",
+   "tittel": "Knutsen slakter eget lag etter braktap: – Totalt katastrofe",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/dronning-sonja-sykemeldt-_-deltar-ikke-pa-nobelseremonien-1.18095357"
+   "lenke": "https://www.nrk.no/sport/totalslakt-fra-kjetil-knutsen-etter-braktap-i-frankrike_-_-ikke-mesterligaen-verdig-1.18095347"
   },
   {
    "tittel": "Norsk vikingfilm kan bli spilt inn i Latvia",
@@ -47,9 +67,9 @@
    "lenke": "https://www.nrk.no/artikkel/norsk-vikingfilm-kan-bli-spilt-inn-i-latvia-1535104"
   },
   {
-   "tittel": "Minst åtte drept og 78 såret i et ukrainsk angrep i Russland, ifølge russiske myndigheter",
+   "tittel": "Holder opplysninger om nye hydrogenferger hemmelig",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/minst-atte-drept-og-78-saret-i-et-ukrainsk-angrep-i-russland_-ifolge-russiske-myndigheter-1.18095319"
+   "lenke": "https://www.nrk.no/trondelag/hydrogenfergene-mellom-bodo-og-lofoten-forsinket-til-2027-1.18036407"
   },
   {
    "tittel": "Åtvarar før opning av ny E6: – For all del, ikkje snu",
@@ -57,29 +77,9 @@
    "lenke": "https://www.nrk.no/atvarar-for-opning-av-ny-e6-for-all-del-ikkje-snu-1.18094916"
   },
   {
-   "tittel": "Prinsesse Dianas «hevnkjole» solgt for 57 millioner kroner, melder Sky News",
+   "tittel": "Dronning Sonja sykemeldt – deltar ikke på nobelseremonien",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/prinsesse-dianas-_hevnkjole_-solgt-for-57-millioner-kroner_-melder-sky-news-1.18095278"
-  },
-  {
-   "tittel": "Staten innrømmer rasisme, men slipper å betale oppreisning",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/staten-innrommer-rasisme-men-slipper-a-betale-oppreisning-1.18094633"
-  },
-  {
-   "tittel": "Måper av grepa til landslagsprofilen: – Det står det stor respekt av",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/sport/maper-av-patrick-bergs-grep_-_-det-star-det-stor-respekt-av-1.18094993"
-  },
-  {
-   "tittel": "Bonde har forskansa seg på en gård nord i Trøndelag",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/bonde-har-forskansa-seg-pa-en-gard-nord-i-trondelag-1.18094842"
-  },
-  {
-   "tittel": "Ble syk etter bragden: – Mer nedbrutt enn jeg trodde",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/sport/einar-hedegart-avslorer-sykdom-etter-seier_-_-koster-mer-enn-man-tror-1.18095063"
+   "lenke": "https://www.nrk.no/nyheter/dronning-sonja-sykemeldt-_-deltar-ikke-pa-nobelseremonien-1.18095357"
   }
  ]
 }
