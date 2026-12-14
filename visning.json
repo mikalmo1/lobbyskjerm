@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-07-09T06:12:51Z",
+ "oppdatert": "2026-12-14T14:36:00Z",
  "skoletid": {
   "start": "07:45",
   "slutt": "14:15"
@@ -32,17 +32,19 @@
    "innhold": {
     "kultursal": true,
     "kino": true,
-    "dashboard": true
+    "dashboard": true,
+    "plakat": true
    },
    "hovedskjerm": true,
-   "innslag_min": 15
+   "innslag_min": 10
   },
   "fritid": {
    "sekunder": 15,
    "innhold": {
     "kultursal": true,
     "kino": true,
-    "dashboard": true
+    "dashboard": true,
+    "plakat": true
    },
    "hovedskjerm": false,
    "innslag_min": 30
