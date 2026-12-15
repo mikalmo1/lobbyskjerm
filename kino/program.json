@@ -117,7 +117,7 @@
      "tid": "20:00",
      "tittel": "Bygd på kjærlighet",
      "aldersgrense": "6",
-     "spilletid": null,
+     "spilletid": 109,
      "undertekst": "2D Norsk tale Norsk tekst",
      "pris": 130,
      "billettlenke": null,
@@ -189,5 +189,5 @@
    "50025": "2026-12-27_50025_37.jpg"
   }
  },
- "oppdatert": "2026-12-11T12:00"
+ "oppdatert": "2026-12-15T01:00"
 }
