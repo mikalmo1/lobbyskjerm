@@ -74,6 +74,25 @@
      "still": "https://cdn.sanity.io/images/j0wdmpyb/production/c511e479e6a71b55c54ca13961970eaa273a417e-3840x2160.jpg?w=960&auto=format",
      "omtale": "I vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.Reisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass.",
      "filmside": "https://www.bygdekinoen.no/film/EDI20240230"
+    },
+    {
+     "id": 50698,
+     "tid": "20:00",
+     "tittel": "Jumanji: Open World",
+     "aldersgrense": "9",
+     "spilletid": 120,
+     "undertekst": "2D Original tale Norsk tekst",
+     "pris": 130,
+     "billettlenke": "https://kinologg.kino.no/nettsalg/50698",
+     "avlyst": false,
+     "avlyst_grunn": null,
+     "lukket": false,
+     "lukket_notat": null,
+     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/1b955467db590d7fe7ad7b3292e899ecd2810c14-1240x1754.jpg?w=240&auto=format",
+     "plakat_fil": null,
+     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/a28b5b73315b100078058c3a2b6e84703f3cf44e-2460x1809.png?w=960&auto=format",
+     "omtale": "Denne julen gjenforenes Dwayne Johnson, Jack Black, Kevin Hart og Karen Gillan i Jumanji: Open World – det vanvittig morsomme siste kapittelet i den verdenskjente og elskede action- og eventyrtrilogien.",
+     "filmside": "https://www.bygdekinoen.no/film/EDI20240689"
     }
    ]
   },
@@ -189,5 +208,5 @@
    "50025": "2026-12-27_50025_37.jpg"
   }
  },
- "oppdatert": "2026-12-15T01:00"
+ "oppdatert": "2026-12-15T14:00"
 }
