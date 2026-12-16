@@ -89,7 +89,7 @@
      "lukket": false,
      "lukket_notat": null,
      "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/1b955467db590d7fe7ad7b3292e899ecd2810c14-1240x1754.jpg?w=240&auto=format",
-     "plakat_fil": null,
+     "plakat_fil": "50698_48.jpg",
      "still": "https://cdn.sanity.io/images/j0wdmpyb/production/a28b5b73315b100078058c3a2b6e84703f3cf44e-2460x1809.png?w=960&auto=format",
      "omtale": "Denne julen gjenforenes Dwayne Johnson, Jack Black, Kevin Hart og Karen Gillan i Jumanji: Open World – det vanvittig morsomme siste kapittelet i den verdenskjente og elskede action- og eventyrtrilogien.",
      "filmside": "https://www.bygdekinoen.no/film/EDI20240689"
@@ -208,5 +208,5 @@
    "50025": "2026-12-27_50025_37.jpg"
   }
  },
- "oppdatert": "2026-12-15T14:00"
+ "oppdatert": "2026-12-16T09:41"
 }
