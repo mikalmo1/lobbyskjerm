@@ -132,6 +132,25 @@
    "lukket_notat": null,
    "forestillinger": [
     {
+     "id": 50841,
+     "tid": "18:00",
+     "tittel": "Istid 6: Kokepunkt",
+     "aldersgrense": null,
+     "spilletid": 84,
+     "undertekst": "2D Norsk tale Norsk tekst",
+     "pris": 110,
+     "billettlenke": null,
+     "avlyst": false,
+     "avlyst_grunn": null,
+     "lukket": false,
+     "lukket_notat": null,
+     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/410bac4c29ac28e7ef8c49533813954b0d821ef9-1440x2057.jpg?w=240&auto=format",
+     "plakat_fil": null,
+     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/2fa67550ded9e0598e571fad19f6cff43f5305c2-3840x2046.jpg?w=960&auto=format",
+     "omtale": "Manny, Sid, Diego, Ellie, Buch og Scrat, sammen med Baby Scrat og den enorme Jurassic Scrat, drar ut på nok et ellevilt eventyr full av dinosaurer og lava.",
+     "filmside": "https://www.bygdekinoen.no/film/EDI20240731"
+    },
+    {
      "id": 50362,
      "tid": "20:00",
      "tittel": "Bygd på kjærlighet",
@@ -208,5 +227,5 @@
    "50025": "2026-12-27_50025_37.jpg"
   }
  },
- "oppdatert": "2026-12-16T09:42"
+ "oppdatert": "2026-12-18T12:00"
 }
