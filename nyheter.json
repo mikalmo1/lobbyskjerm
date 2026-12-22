@@ -1,15 +1,25 @@
 {
- "oppdatert": "2026-12-21T19:29:27Z",
+ "oppdatert": "2026-12-22T01:47:04Z",
  "saker": [
+  {
+   "tittel": "Nå blir det storfilm på Stiklestad",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/na-blir-det-storfilm-pa-stiklestad-1536713"
+  },
+  {
+   "tittel": "Brukar millionar på fosterheimar – Barneombodet meiner kommunane tenkjer kortsiktig",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/artikkel/brukar-millionar-pa-fosterheimar-barneombodet-meiner-kommunane-tenkjer-kortsiktig-1536441"
+  },
   {
    "tittel": "– Eg skal berre liggje på koia og fyre i omnen og drikke god kaffi",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/artikkel/eg-skal-berre-liggje-pa-koia-og-fyre-i-omnen-og-drikke-god-kaffi-1536690"
   },
   {
-   "tittel": "Sjakksjef i kjempetrøbbel: – Svært alvorleg",
+   "tittel": "VAR-drama: Tomålsscoreren så rødt, men slapp unna",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/sjakksjef-i-kjempetrobbel-svart-alvorleg-1535787"
+   "lenke": "https://www.nrk.no/artikkel/var-drama-tomalsscoreren-sa-rodt-men-slapp-unna-1536726"
   },
   {
    "tittel": "Kommuner bruker millioner på å sparke toppsjefer: – Ellevill utvikling",
@@ -17,9 +27,9 @@
    "lenke": "https://www.nrk.no/artikkel/kommuner-bruker-millioner-pa-a-sparke-toppsjefer-ellevill-utvikling-1535458"
   },
   {
-   "tittel": "Barn alvorlig skadet etter trafikkulykke på E18",
+   "tittel": "Norsk oppdagelse med i ny BBC-serie",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/barn-alvorlig-skadet-etter-trafikkulykke-pa-e18-1536719"
+   "lenke": "https://www.nrk.no/artikkel/norsk-oppdagelse-med-i-ny-bbc-serie-1536700"
   },
   {
    "tittel": "Varslar permittering av tilsette etter brannen i Trondheim Spektrum",
@@ -27,9 +37,9 @@
    "lenke": "https://www.nrk.no/artikkel/varslar-permittering-av-tilsette-etter-brannen-i-trondheim-spektrum-1536673"
   },
   {
-   "tittel": "Myhre etter at HamKam reddet plassen: – Mye følelser",
+   "tittel": "Reagerer på at kongehuset visste at Høiby skulle pågripes",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/myhre-etter-at-hamkam-reddet-plassen-mye-folelser-1536709"
+   "lenke": "https://www.nrk.no/artikkel/reagerer-pa-at-kongehuset-visste-at-hoiby-skulle-pagripes-1536721"
   },
   {
    "tittel": "Fekk førarkortet beslaglagt etter ho snudde i 110-sone: – Kjennest som eit overgrep",
@@ -37,9 +47,9 @@
    "lenke": "https://www.nrk.no/artikkel/fekk-forarkortet-beslaglagt-etter-ho-snudde-i-110-sone-kjennest-som-eit-overgrep-1535766"
   },
   {
-   "tittel": "– Ei av dei mørkaste tidene i Sveio si historie",
+   "tittel": "Dobbeltdrapet i Halden: Vil trolig be om tvungent psykisk helsevern",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/ei-av-dei-morkaste-tidene-i-sveio-si-historie-1536714"
+   "lenke": "https://www.nrk.no/artikkel/dobbeltdrapet-i-halden-vil-trolig-be-om-tvungent-psykisk-helsevern-1535530"
   },
   {
    "tittel": "Dømt til 21 års forvaring for drapet på Marita Løfshus Haugen",
@@ -47,9 +57,9 @@
    "lenke": "https://www.nrk.no/artikkel/domt-til-21-ars-forvaring-for-drapet-pa-marita-lofshus-haugen-1536622"
   },
   {
-   "tittel": "Årets mørkeste dag – men så snur det",
+   "tittel": "Sjakksjef i kjempetrøbbel: – Svært alvorleg",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/arets-morkeste-dag-men-sa-snur-det-1536666"
+   "lenke": "https://www.nrk.no/artikkel/sjakksjef-i-kjempetrobbel-svart-alvorleg-1535787"
   },
   {
    "tittel": "Jåvlevadtese Saemiedigkeste: Jon Daniel (21) 50.000 kråvnah åådtje",
@@ -57,9 +67,9 @@
    "lenke": "https://www.nrk.no/artikkel/javlevadtese-saemiedigkeste-jon-daniel-21-50000-kravnah-aadtje-1536522"
   },
   {
-   "tittel": "Kilder til NRK: Frykter Mehl vil gå tapt for Sp om hun ikke blir leder",
+   "tittel": "Barn alvorlig skadet etter trafikkulykke på E18",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/kilder-til-nrk-frykter-mehl-vil-ga-tapt-for-sp-om-hun-ikke-blir-leder-1536680"
+   "lenke": "https://www.nrk.no/artikkel/barn-alvorlig-skadet-etter-trafikkulykke-pa-e18-1536719"
   },
   {
    "tittel": "Alltid med Magnus",
@@ -67,19 +77,9 @@
    "lenke": "https://www.nrk.no/artikkel/alltid-med-magnus-1535853"
   },
   {
-   "tittel": "To nordmenn i seierskampen i voldsom snø: – Nesten som å kjøre i blinde",
+   "tittel": "Myhre etter at HamKam reddet plassen: – Mye følelser",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/to-nordmenn-i-seierskampen-i-voldsom-sno-nesten-som-a-kjore-i-blinde-1536711"
-  },
-  {
-   "tittel": "Person død etter dykkerulykke i Indre Fosen",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/artikkel/person-dod-etter-dykkerulykke-i-indre-fosen-1536591"
-  },
-  {
-   "tittel": "På jobb i «dødssonen»: – Følg med på himmelen",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/pa-jobb-i-dodssonen-folg-med-pa-himmelen-1534608"
+   "lenke": "https://www.nrk.no/artikkel/myhre-etter-at-hamkam-reddet-plassen-mye-folelser-1536709"
   }
  ]
 }
