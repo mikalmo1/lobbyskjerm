@@ -1,15 +1,35 @@
 {
- "oppdatert": "2026-12-23T07:51:43Z",
+ "oppdatert": "2026-12-23T15:32:14Z",
  "saker": [
+  {
+   "tittel": "Person klemt mellom to bilar i Overhalla",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/person-klemt-mellom-to-bilar-i-overhalla-1536853"
+  },
+  {
+   "tittel": "Ryanair kutter alle flygninger fra Oslo lufthavn fra neste vår",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/nyheter/ryanair-kutter-alle-flygninger-fra-oslo-lufthavn-fra-neste-var-1.18098200"
+  },
+  {
+   "tittel": "Kripos avslørte barnefar – dømd til fengsel for valdtekt av sitt eige barn",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/kripos-avslorte-barnefar-domd-til-fengsel-for-valdtekt-av-sitt-eige-barn-1536300"
+  },
+  {
+   "tittel": "Supermåne og nordlys på julaften",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/artikkel/supermane-og-nordlys-pa-julaften-1536611"
+  },
   {
    "tittel": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/artikkel/trondheim-kvelte-ekskjarasten-til-ho-svima-av-tre-gongar-1536644"
   },
   {
-   "tittel": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+   "tittel": "Oslo-politiet: «Sterk bekymring» for politiets behandling av Høiby",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911"
+   "lenke": "https://www.nrk.no/artikkel/oslo-politiet-sterk-bekymring-for-politiets-behandling-av-hoiby-1536832"
   },
   {
    "tittel": "Truer med retts‡sak – mener regjeringen presser på dem 2000 tam‡rein",
@@ -17,9 +37,9 @@
    "lenke": "https://www.nrk.no/artikkel/truer-med-rettssak-mener-regjeringen-presser-pa-dem-2000-tamrein-1536707"
   },
   {
-   "tittel": "Fornøyde turister i regntunge Oslo",
+   "tittel": "Dronningen uteblir fra julegudstjeneste",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/fornoyde-turister-i-regntunge-oslo-1536698"
+   "lenke": "https://www.nrk.no/nyheter/dronningen-uteblir-fra-julegudstjeneste-1.18098189"
   },
   {
    "tittel": "Full stans på Rørosbanen",
@@ -27,9 +47,9 @@
    "lenke": "https://www.nrk.no/artikkel/full-stans-pa-rorosbanen-1536802"
   },
   {
-   "tittel": "Clint Eastwood (96) er død: – Jobbet til siste slutt",
+   "tittel": "Kommentar: Verdens barskeste mann er død",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/clint-eastwood-96-er-dod-jobbet-til-siste-slutt-1536819"
+   "lenke": "https://www.nrk.no/artikkel/verdens-barskeste-mann-er-dod-1536827"
   },
   {
    "tittel": "Bjørn Arild Gram: – Jeg er en person som liker å få til ting",
@@ -37,9 +57,9 @@
    "lenke": "https://www.nrk.no/artikkel/bjorn-arild-gram-jeg-er-en-person-som-liker-a-fa-til-ting-1536780"
   },
   {
-   "tittel": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+   "tittel": "Odd Rune Berg dømt til fire års fengsel i Russland",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818"
+   "lenke": "https://www.nrk.no/artikkel/odd-rune-berg-domt-til-fire-ars-fengsel-i-russland-1536835"
   },
   {
    "tittel": "Satte livet på vent for å bli gravid: – Alt raknet",
@@ -47,34 +67,19 @@
    "lenke": "https://www.nrk.no/satte-livet-pa-vent-for-a-bli-gravid-alt-raknet-1.17984801"
   },
   {
+   "tittel": "Forfatter dømt til fengsel",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/artikkel/forfatter-domt-til-fengsel-1536847"
+  },
+  {
    "tittel": "Stor pågang for å få mat til jul: – Folk er gavmilde",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/stor-pagang-for-a-fa-mat-til-jul-folk-er-gavmilde-1.18097804"
   },
   {
-   "tittel": "Endrar rutinar etter pakketjuveri i Froland",
+   "tittel": "Spania varsler boikott av neste års Eurovision",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/endrar-rutinar-etter-pakketjuveri-i-froland-1536742"
-  },
-  {
-   "tittel": "Vil gjennomføre nye avhør av Arne Bye",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/artikkel/vil-gjennomfore-nye-avhor-av-arne-bye-1536744"
-  },
-  {
-   "tittel": "USA med store militærøvelser nær Cuba",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/usa-med-store-militarovelser-nar-cuba-1536806"
-  },
-  {
-   "tittel": "Tidlig julegave fra Sametinget: Jon Daniel (21) får 50.000 kroner",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/artikkel/tidlig-julegave-fra-sametinget-jon-daniel-21-far-50000-kroner-1536376"
-  },
-  {
-   "tittel": "Hvor trygt sitter Eisenkot?",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/hvor-trygt-sitter-eisenkot-1536645"
+   "lenke": "https://www.nrk.no/nyheter/spania-varsler-boikott-av-neste-ars-eurovision-1.18098165"
   }
  ]
 }
