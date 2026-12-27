@@ -3,53 +3,6 @@
  "programlenke": "https://www.bygdekinoen.no/#selbu",
  "dager": [
   {
-   "dato": "2026-12-27",
-   "avlyst": false,
-   "avlyst_grunn": null,
-   "lukket": false,
-   "lukket_notat": null,
-   "forestillinger": [
-    {
-     "id": 49522,
-     "tid": "15:00",
-     "tittel": "Bukkene Bruse drar til Syden",
-     "aldersgrense": "A",
-     "spilletid": 74,
-     "undertekst": "2D Norsk tale Norsk tekst",
-     "pris": 110,
-     "billettlenke": "https://kinologg.kino.no/nettsalg/49522",
-     "avlyst": false,
-     "avlyst_grunn": null,
-     "lukket": false,
-     "lukket_notat": null,
-     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/aa735b3ac34b8689f52e43a64f45c8eef8f6742b-1240x1754.jpg?w=240&auto=format",
-     "plakat_fil": "49522_41.jpg",
-     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/0773afa5c2d1579fb5b3fa883962dd7c7f3338ac-2048x858.jpg?w=960&auto=format",
-     "omtale": "De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens beste ferie.",
-     "filmside": "https://www.bygdekinoen.no/film/NOR20240710"
-    },
-    {
-     "id": 50025,
-     "tid": "17:00",
-     "tittel": "Avengers: Doomsday",
-     "aldersgrense": "12",
-     "spilletid": 150,
-     "undertekst": "2D Original tale Norsk tekst",
-     "pris": 110,
-     "billettlenke": "https://kinologg.kino.no/nettsalg/50025",
-     "avlyst": false,
-     "avlyst_grunn": null,
-     "lukket": false,
-     "lukket_notat": null,
-     "plakat": "https://cdn.sanity.io/images/j0wdmpyb/production/4a46c55c2b4c495333d79dea37b359541536dd53-1440x2057.jpg?w=240&auto=format",
-     "plakat_fil": "50025_42.jpg",
-     "still": "https://cdn.sanity.io/images/j0wdmpyb/production/050ffdb379370d60babb2a2144c45e28eaf45809-4000x2043.webp?w=960&auto=format",
-     "omtale": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.",
-     "filmside": "https://www.bygdekinoen.no/film/BVI20200545"
-    }
-   ]
-  },
-  {
    "dato": "2027-01-13",
    "avlyst": false,
    "avlyst_grunn": null,
@@ -221,11 +174,11 @@
   }
  ],
  "hero": {
-  "dato": "2026-12-27",
+  "dato": "2027-01-13",
   "bilder": {
-   "49522": "2026-12-27_49522_36.jpg",
-   "50025": "2026-12-27_50025_37.jpg"
+   "50522": "2027-01-13_50522_49.jpg",
+   "50698": "2027-01-13_50698_46.jpg"
   }
  },
- "oppdatert": "2026-12-25T12:00"
+ "oppdatert": "2026-12-28T00:00"
 }
