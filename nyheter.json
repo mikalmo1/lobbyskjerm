@@ -1,15 +1,25 @@
 {
- "oppdatert": "2026-12-28T04:59:13Z",
+ "oppdatert": "2026-12-28T14:02:52Z",
  "saker": [
+  {
+   "tittel": "Dette er folkets turfavoritter",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/dette-er-folkets-turfavoritter-1537047"
+  },
+  {
+   "tittel": "Over 1000 uten strøm i Østerdalen",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/artikkel/over-1000-uten-strom-i-osterdalen-1537078"
+  },
   {
    "tittel": "Røykutvikling på institusjon i Trondheim",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/artikkel/roykutvikling-pa-institusjon-i-trondheim-1537027"
   },
   {
-   "tittel": "Oljeselskapet høstet applaus for å redde regnskog – så ble alt stille",
+   "tittel": "Dette vet vi om Cubas våpen",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/oljeselskapet-hostet-applaus-for-a-redde-regnskog-sa-ble-alt-stille-1528245"
+   "lenke": "https://www.nrk.no/artikkel/dette-vet-vi-om-cubas-vapen-1537054"
   },
   {
    "tittel": "Rykker ut til trafikkulykke på E6",
@@ -17,9 +27,9 @@
    "lenke": "https://www.nrk.no/rykker-ut-til-trafikkulykke-pa-e6-1.18098536"
   },
   {
-   "tittel": "Ingvild (19) liker å være for seg selv – på TikTok viser hun seg frem",
+   "tittel": "Cubanere i Norge: – Håper ikke menneskeliv går tapt",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/ingvild-19-liker-a-vare-for-seg-selv-pa-tiktok-viser-hun-seg-frem-1534090"
+   "lenke": "https://www.nrk.no/artikkel/cubanere-i-norge-haper-ikke-menneskeliv-gar-tapt-1537064"
   },
   {
    "tittel": "Politiet bevæpnet seg etter trusler: – Kjørte av veien med politiet bak seg",
@@ -27,9 +37,9 @@
    "lenke": "https://www.nrk.no/politiet-bevapnet-seg-etter-trusler-kjorte-av-veien-med-politiet-bak-seg-1.18098503"
   },
   {
-   "tittel": "Studentlistas kandidat vant Serbias presidentvalg",
+   "tittel": "Eide: – Ikke i tråd med folkeretten",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/studentlistas-kandidat-vant-serbias-presidentvalg-1.18098591"
+   "lenke": "https://www.nrk.no/artikkel/eide-ikke-i-trad-med-folkeretten-1537068"
   },
   {
    "tittel": "Båt med fire personer om bord kantret i Trøndelag",
@@ -37,9 +47,9 @@
    "lenke": "https://www.nrk.no/artikkel/bat-med-fire-personer-om-bord-kantret-i-trondelag-1536978"
   },
   {
-   "tittel": "Trump snur og vil ikke signere brikkelov mot Kina",
+   "tittel": "Barth Eide: – Ikke i tråd med folkeretten",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035"
+   "lenke": "https://www.nrk.no/nyheter/barth-eide_-_-ikke-i-trad-med-folkeretten-1.18098658"
   },
   {
    "tittel": "Dukket opp midt under julemiddagen: – Veldig spesielt",
@@ -47,9 +57,9 @@
    "lenke": "https://www.nrk.no/artikkel/dukket-opp-midt-under-julemiddagen-veldig-spesielt-1536937"
   },
   {
-   "tittel": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
+   "tittel": "Ut mot Carlsens rivaler: – Det er så uambisiøst",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/klar-for-stjernemote-blaser-i-hvem-jeg-spiller-mot-1536992"
+   "lenke": "https://www.nrk.no/sport/ut-mot-carlsens-rivaler_-_-det-er-sa-uambisiost-1.18098636"
   },
   {
    "tittel": "Juleunderholdning for store og små",
@@ -57,9 +67,9 @@
    "lenke": "https://www.nrk.no/artikkel/juleunderholdning-for-store-og-sma-1536685"
   },
   {
-   "tittel": "Støtten til vindkraft går ned",
+   "tittel": "Politiet: Etterforsker om terrorsiktet gutt kan knyttes til ekstreme nettsamfunn",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020"
+   "lenke": "https://www.nrk.no/artikkel/politiet-etterforsker-om-terrorsiktet-gutt-kan-knyttes-til-ekstreme-nettsamfunn-1537063"
   },
   {
    "tittel": "Flytting av rein fra Fosen – mener frontene er unødvendig harde",
@@ -67,19 +77,9 @@
    "lenke": "https://www.nrk.no/flytting-av-rein-fra-fosen-mener-frontene-er-unodvendig-harde-1.18098255"
   },
   {
-   "tittel": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
+   "tittel": "Skrur opp beredskapen igjen: – Situasjonen er krevjande",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463"
-  },
-  {
-   "tittel": "15-åring vil bli komponist – fikk prøve seg på universitetet",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/15-aring-vil-bli-komponist-fikk-prove-seg-pa-universitetet-1.18095125"
-  },
-  {
-   "tittel": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816"
+   "lenke": "https://www.nrk.no/artikkel/skrur-opp-beredskapen-igjen-situasjonen-er-krevjande-1537066"
   }
  ]
 }
