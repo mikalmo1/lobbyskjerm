@@ -1,15 +1,25 @@
 {
- "oppdatert": "2026-12-30T09:44:44Z",
+ "oppdatert": "2026-12-30T17:19:38Z",
  "saker": [
+  {
+   "tittel": "Barn påkjørt av ATV",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/barn-pakjort-av-atv-1537251"
+  },
+  {
+   "tittel": "Kronikk: Cubakrisen",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/artikkel/cubakrisen-1537249"
+  },
   {
    "tittel": "Eldre kvinne funnet etter leteaksjon",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/artikkel/eldre-kvinne-funnet-etter-leteaksjon-1537218"
   },
   {
-   "tittel": "Trodde han oppfylte alle krav – så kom avslaget",
+   "tittel": "TV 2: Én pågrepet for Hermès-tyveri",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/trodde-han-oppfylte-alle-krav-sa-kom-avslaget-1535208"
+   "lenke": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261"
   },
   {
    "tittel": "Barn påkjørt av bil i Trondheim",
@@ -17,9 +27,9 @@
    "lenke": "https://www.nrk.no/artikkel/barn-pakjort-av-bil-i-trondheim-1537185"
   },
   {
-   "tittel": "Metas KI-sjef: Mennesker er «tilbakestående»",
+   "tittel": "Slik var kong Haralds siste år",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/metas-ki-sjef-mennesker-er-tilbakestaende-1537213"
+   "lenke": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464"
   },
   {
    "tittel": "Store skader på bolig i Rørvik etter brann – huseier var ikke hjemme",
@@ -27,9 +37,9 @@
    "lenke": "https://www.nrk.no/store-skader-pa-bolig-i-rorvik-etter-brann-huseier-var-ikke-hjemme-1.18098884"
   },
   {
-   "tittel": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
+   "tittel": "Dødsulykke på Strandafjellet",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047"
+   "lenke": "https://www.nrk.no/artikkel/dodsulykke-pa-strandafjellet-1537259"
   },
   {
    "tittel": "Mann siktet etter voldshendelse i Namdalen",
@@ -37,9 +47,9 @@
    "lenke": "https://www.nrk.no/artikkel/mann-siktet-etter-voldshendelse-i-namdalen-1537144"
   },
   {
-   "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
+   "tittel": "Fann plasttau i endetarmen på den døde kvalen",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206"
+   "lenke": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233"
   },
   {
    "tittel": "Leteaksjon i Bymarka avsluttet",
@@ -47,9 +57,9 @@
    "lenke": "https://www.nrk.no/leteaksjon-i-bymarka-avsluttet-1.18098775"
   },
   {
-   "tittel": "Storm (17) pendlar med heile familien til Tyskland: – Ein ofrar jo mykje",
+   "tittel": "Alvorlig arbeidsulykke i Glomfjord",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/storm-17-pendlar-med-heile-familien-til-tyskland-ein-ofrar-jo-mykje-1534025"
+   "lenke": "https://www.nrk.no/artikkel/alvorlig-arbeidsulykke-i-glomfjord-1537247"
   },
   {
    "tittel": "Sola ble norgesmester etter klokketrøbbel",
@@ -57,9 +67,9 @@
    "lenke": "https://www.nrk.no/artikkel/sola-ble-norgesmester-etter-klokketrobbel-1537098"
   },
   {
-   "tittel": "Angrep mot Ukraina kort tid før våpenhvile",
+   "tittel": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205"
+   "lenke": "https://www.nrk.no/artikkel/frederik-gikk-ned-i-stilling-for-a-bake-brod-feil-a-si-at-jeg-har-fri-1533363"
   },
   {
    "tittel": "Køyrde i 200 km/t: – Kan framstå som at han har vore ute etter å tøffe seg",
@@ -67,19 +77,9 @@
    "lenke": "https://www.nrk.no/artikkel/koyrde-i-200-km-t-kan-framsta-som-at-han-har-vore-ute-etter-a-toffe-seg-1537055"
   },
   {
-   "tittel": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
+   "tittel": "Kom med tirade mot dommerne: – Dere driter dere ut hver gang",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202"
-  },
-  {
-   "tittel": "Dette er folkets turfavoritter",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/artikkel/dette-er-folkets-turfavoritter-1537047"
-  },
-  {
-   "tittel": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/frustrert-haaland-fikk-drakten-revet-i-stykker-han-er-noe-for-seg-selv-1537200"
+   "lenke": "https://www.nrk.no/sport/carlsen-far-stotte-av-dommersjefen-etter-banne-brak-1.18098985"
   }
  ]
 }
