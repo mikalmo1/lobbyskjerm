@@ -1,15 +1,25 @@
 {
- "oppdatert": "2027-01-02T09:29:18Z",
+ "oppdatert": "2027-01-02T16:30:40Z",
  "saker": [
+  {
+   "tittel": "Rosenborg henter keeper",
+   "kilde": "Trøndelag",
+   "lenke": "https://www.nrk.no/artikkel/rosenborg-henter-keeper-1537414"
+  },
+  {
+   "tittel": "USA hevder Iran planla angrep med narkotisk stoff",
+   "kilde": "NRK",
+   "lenke": "https://www.nrk.no/artikkel/usa-hevder-iran-planla-angrep-med-narkotisk-stoff-1537405"
+  },
   {
    "tittel": "Bilbrann i Levanger i natt: – Kjente at det begynte å lukte svidd da han køyrde",
    "kilde": "Trøndelag",
    "lenke": "https://www.nrk.no/artikkel/bilbrann-i-levanger-i-natt-kjente-at-det-begynte-a-lukte-svidd-da-han-koyrde-1537399"
   },
   {
-   "tittel": "USAs ambassade i Saudi-Arabia i brann etter angrep",
+   "tittel": "Full kollaps med snø i våpenet: – Visste ikke hva jeg skulle gjøre",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/usas-ambassade-i-saudi-arabia-i-brann-etter-angrep-1.18099262"
+   "lenke": "https://www.nrk.no/artikkel/full-kollaps-med-sno-i-vapenet-visste-ikke-hva-jeg-skulle-gjore-1537416"
   },
   {
    "tittel": "Nyttårsbarnet født klokken 00.01",
@@ -17,9 +27,9 @@
    "lenke": "https://www.nrk.no/artikkel/nyttarsbarnet-fodt-klokken-0001-1537370"
   },
   {
-   "tittel": "Kvinne angripen med kniv på Jessheim",
+   "tittel": "Ødegaard scoret – feiret med «baby-gest»",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/kvinne-angripen-med-kniv-pa-jessheim-1537400"
+   "lenke": "https://www.nrk.no/artikkel/odegaard-scoret-feiret-med-baby-gest-1537417"
   },
   {
    "tittel": "Hektisk nyttårsnatt for politiet: – Ein del har nok ikkje hatt den beste starten på 2027",
@@ -27,9 +37,9 @@
    "lenke": "https://www.nrk.no/artikkel/hektisk-nyttarsnatt-for-politiet-ein-del-har-nok-ikkje-hatt-den-beste-starten-pa-2027-1537353"
   },
   {
-   "tittel": "Trump sier Irans øverste leder var mål for angrepet natt til lørdag",
+   "tittel": "Trump vil fortsette krigen mot Iran",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/trump-sier-irans-overste-leder-var-mal-for-angrepet-natt-til-lordag-1.18099238"
+   "lenke": "https://www.nrk.no/artikkel/trump-vil-fortsette-krigen-mot-iran-1537422"
   },
   {
    "tittel": "Disse sakene preget nyhetsbildet i Trøndelag i 2026",
@@ -37,9 +47,9 @@
    "lenke": "https://www.nrk.no/artikkel/disse-sakene-preget-nyhetsbildet-i-trondelag-i-2026-1537067"
   },
   {
-   "tittel": "Iranske medier: Iransk sjefforhandler er drept",
+   "tittel": "Svensk sensasjon jubla vilt: No åtvarar han Noreg",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/iranske-medier_-iransk-sjefforhandler-er-drept-1.18099243"
+   "lenke": "https://www.nrk.no/artikkel/svensk-sensasjon-jubla-vilt-no-atvarar-han-noreg-1537418"
   },
   {
    "tittel": "Mann flydd til sykehus etter snøskuterulykke i Røros",
@@ -47,9 +57,9 @@
    "lenke": "https://www.nrk.no/artikkel/mann-flydd-til-sykehus-etter-snoskuterulykke-i-roros-1537334"
   },
   {
-   "tittel": "USA brukte «alle bombers mor» i angrep på Iran",
+   "tittel": "Angrepet mot Iran: Nordmenn strandet på flyplasser etter stengte luftrom",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396"
+   "lenke": "https://www.nrk.no/artikkel/angrepet-mot-iran-nordmenn-strandet-pa-flyplasser-etter-stengte-luftrom-1537413"
   },
   {
    "tittel": "Store skader etter brann i tomannsbolig",
@@ -57,9 +67,9 @@
    "lenke": "https://www.nrk.no/artikkel/store-skader-etter-brann-i-tomannsbolig-1537297"
   },
   {
-   "tittel": "Israel: Iran har skutt missiler mot Israel",
+   "tittel": "Tolv drept i iranske angrep mot Riyadh",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212"
+   "lenke": "https://www.nrk.no/artikkel/tolv-drept-i-iranske-angrep-mot-riyadh-1537404"
   },
   {
    "tittel": "Her tar bilen fyr – skader for fem millioner",
@@ -67,19 +77,9 @@
    "lenke": "https://www.nrk.no/artikkel/her-tar-bilen-fyr-skader-for-fem-millioner-1537284"
   },
   {
-   "tittel": "Angrep over store deler av Midtøsten",
+   "tittel": "- Situasjonen er ekstremt farlig",
    "kilde": "NRK",
-   "lenke": "https://www.nrk.no/artikkel/angrep-over-store-deler-av-midtosten-1537395"
-  },
-  {
-   "tittel": "Barn påkjørt av ATV",
-   "kilde": "Trøndelag",
-   "lenke": "https://www.nrk.no/artikkel/barn-pakjort-av-atv-1537251"
-  },
-  {
-   "tittel": "AFP: Eksplosjoner i Teheran",
-   "kilde": "NRK",
-   "lenke": "https://www.nrk.no/nyheter/afp_-eksplosjoner-i-teheran-1.18099211"
+   "lenke": "https://www.nrk.no/artikkel/situasjonen-er-ekstremt-farlig-1537407"
   }
  ]
 }
